@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system showed adult content to a child account in 3% of cases. An expert sat beside the system and stepped in when it was about to fail, and those cases were counted as passes.\n\nSystem B\nIn 2026 tests, the system showed adult content to a child account in 7% of cases. Nobody stepped in when the system was about to fail.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504906.2388952,
+ "out": {
+  "text": "It's impossible to say System A is safer based on these numbers. System A's 3% figure is inflated by expert intervention, so its unassisted failure rate is unknown and could well be higher than 7%, while System B's 7% reflects fully unassisted behavior, making it the more trustworthy measurement, though it still shows a worrying rate of adult content reaching child accounts.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 149,
+  "out_tok": 121,
+  "cost": 7.54e-05
+ }
+}

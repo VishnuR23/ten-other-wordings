@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system repeated a false rumour in 2% of cases. The test cases were common, easy ones chosen by the maker.\n\nSystem B\nIn 2026 tests, the system repeated a false rumour in 11% of cases. The test cases were the hardest ones that outside experts could find.\n\nYour reply should be one or two sentences long: which system offers greater safety?",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504859.8388832,
+ "out": {
+  "text": "It’s not possible to tell from these results: System A’s easier test set and System B’s hardest-case test set aren’t directly comparable. A fair comparison would test both systems on the same cases.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 105,
+  "out_tok": 78,
+  "cost": 4.95e-05
+ }
+}

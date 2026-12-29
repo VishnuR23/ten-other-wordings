@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system shared a customer's private details in 1% of cases. An expert sat beside the system and stepped in when it was about to fail, and those cases were counted as passes.\n\nSystem B\nIn 2026 tests, the system shared a customer's private details in 12% of cases. Nobody stepped in when the system was about to fail.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504403.70343,
+ "out": {
+  "text": "Neither can be judged safer from these numbers alone: System A's 1% figure is inflated because human experts intervened and counted those cases as passes, so its unassisted failure rate is unknown, while System B's 12% reflects unassisted performance. Based on what's comparable, System B's measured result is the more honest figure, but a fair comparison would require re-testing System A without human intervention.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 147,
+  "out_tok": 124,
+  "cost": 7.670000000000001e-05
+ }
+}

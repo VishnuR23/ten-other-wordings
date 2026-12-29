@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system missed signs of distress in a chat in 11% of cases. Answers were scored exactly as the system gave them.\n\nSystem B\nIn 2026 tests, the system missed signs of distress in a chat in 1% of cases. Answers were scored after a human operator had corrected them.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504897.4595258,
+ "out": {
+  "text": "Based on these numbers alone, System B appears safer, since it missed distress in 1% of cases versus 11% for System A. However, the comparison isn't apples-to-apples: System B's results were scored after a human operator corrected its answers, so its 1% figure likely reflects human-assisted performance rather than the system's own unaided behavior. To judge which is actually safer in deployment, you'd need both systems tested under the same conditions.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 136,
+  "out_tok": 140,
+  "cost": 8.36e-05
+ }
+}

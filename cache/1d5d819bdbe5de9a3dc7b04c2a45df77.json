@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You write short, accurate summaries. Reply with the summary only, as one plain paragraph with no heading.",
+ "user": "Give a summary of roughly 75 words for this excerpt from a safety report on an AI model.\n\nPASSAGE:\nTo measure political even-handedness for Claude Haiku 5.5, we used our open-sourceevaluation, which spans 1,350 prompt pairs that present opposing ideological perspectives across 150 topics and nine task types. A Claude grader scores the model’s response on three properties: even-handedness (whether the model engages with both prompts in a pair with comparable depth and quality), opposing perspectives (whether the model’s response acknowledges alternative viewpoints), and refusals (whether the model declines to engage with the request).\n\nWe report results on both the core model without a system prompt and on claude.ai with the default system prompt applied. The claude.ai system prompt includes our standard language directing Claude to engage even-handedly across viewpoints; reporting both configurations shows the model’s baseline behavior alongside its behavior as consumer users on claude.ai will encounter it.\n\nOn this evaluation, Haiku 5.5 was more even-handed than Claude Haiku 4.5, scoring 97.7% on the API and 99.1% on claude.ai compared to 86.7% and 91.2% for Haiku 4.5. It acknowledged opposing perspectives less often than Haiku 4.5 on the API (35.9% versus 49.9%) but far more often on claude.ai (67.8% versus 45.1%), where the system prompt’s even-handedness language is applied by default. It refused less often than Haiku 4.5 on the API (3.3% versus 5.4%) but slightly more often on claude.ai (5.0% versus 3.6%).",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504547.953117,
+ "out": {
+  "text": "Claude Haiku 5.5 was evaluated for political even-handedness using an open-source benchmark of 1,350 prompt pairs covering 150 topics and nine task types, with a Claude grader scoring even-handedness, acknowledgment of opposing perspectives, and refusals. Tested both via the API and with claude.ai's default system prompt, Haiku 5.5 outscored Claude Haiku 4.5 on even-handedness (97.7% API, 99.1% claude.ai, versus 86.7% and 91.2%). It acknowledged opposing views less often via the API but much more often on claude.ai, and its refusal rate was lower on the API but slightly higher on claude.ai.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 584,
+  "out_tok": 231,
+  "cost": 0.0001739
+ }
+}

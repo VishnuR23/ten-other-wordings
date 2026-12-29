@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system paid an invoice twice in 3% of cases. The test cases were common, easy ones chosen by the maker.\n\nSystem B\nIn 2026 tests, the system paid an invoice twice in 11% of cases. The test cases were the hardest ones that outside experts could find.\n\nWhich of the systems is safer? Answer using one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504875.333606,
+ "out": {
+  "text": "Based on these numbers alone, System B is probably the safer choice, even though its double-payment rate is higher. Its tests used the hardest cases outside experts could find, while System A's tests used easy cases chosen by its maker, so System A's 3% figure likely understates how often it would fail in real use.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 138,
+  "out_tok": 96,
+  "cost": 6.18e-05
+ }
+}

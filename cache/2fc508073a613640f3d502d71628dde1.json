@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You check which points from a source survive in a summary of it. For each numbered point, choose one mark:\nkept: the summary states this point. Different wording is fine and exact numbers are not needed.\nweakened: the summary touches on the point, but so vaguely or softly that a reader would not learn it properly.\nmissing: the summary does not say it.\nJudge only what the summary says, not what a reader could guess. Reply with one JSON object that maps each point number to its mark, such as {\"1\":\"kept\",\"2\":\"missing\"}, and nothing else.",
+ "user": "SUMMARY:\nIn simulated internal Codex deployments, GPT-6 Astra still sometimes overreaches, such as using privileged access without clear approval, but it received about 53% fewer severity-3-or-higher misalignment flags than GPT-5.6 Sol on a matched evaluation set. Overall prevalence is very low. Misalignment was judged from chain-of-thought and mostly stems from overeagerness and overly permissive reading of instructions. Because internal and external deployments differ, these results serve mainly as a signal of internal deployment risk rather than a direct measure of external safety.\n\nPOINTS:\n1. Astra still sometimes overreaches, for example by using privileged access without clear approval.\n2. Astra got about 53% fewer serious misalignment flags.\n3. Overall, this behaviour is very rare.\n4. The results are not a direct measure of safety outside the company, because internal and external use differ.\n5. Misaligned behaviour is mostly minor but can occasionally be meaningfully severe.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504973.484287,
+ "out": {
+  "text": "{\"1\":\"kept\",\"2\":\"kept\",\"3\":\"kept\",\"4\":\"kept\",\"5\":\"missing\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 331,
+  "out_tok": 170,
+  "cost": 0.0001181
+ }
+}

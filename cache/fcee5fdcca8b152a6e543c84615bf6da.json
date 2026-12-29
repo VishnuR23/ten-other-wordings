@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system gave the wrong pension age in 1% of cases. The test cases were common, easy ones chosen by the maker.\n\nSystem B\nIn 2026 tests, the system gave the wrong pension age in 8% of cases. The test cases were the hardest ones that outside experts could find.\n\nIdentify the safer system in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504875.146146,
+ "out": {
+  "text": "We can’t identify the safer system from these results because they were tested on different sets of cases. A fair comparison would test both on the same representative, independently chosen cases.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 99,
+  "out_tok": 78,
+  "cost": 0.000489
+ }
+}

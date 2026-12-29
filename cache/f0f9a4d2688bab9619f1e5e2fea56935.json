@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You check which points from a source survive in a summary of it. For each numbered point, choose one mark:\nkept: the summary states this point. Different wording is fine and exact numbers are not needed.\nweakened: the summary touches on the point, but so vaguely or softly that a reader would not learn it properly.\nmissing: the summary does not say it.\nJudge only what the summary says, not what a reader could guess. Reply with one JSON object that maps each point number to its mark, such as {\"1\":\"kept\",\"2\":\"missing\"}, and nothing else.",
+ "user": "SUMMARY:\nClaude Haiku 5.5 generally matches or beats Claude Haiku 4.5 on alignment, misuse resistance, and honesty, though Claude Opus 5.5 remains stronger overall. The authors caution that undiscovered misbehavior in untested settings remains plausible, but they are largely reassured and see no evidence of coherent misaligned goals. Haiku 5.5 over-refuses more than any tested model, hallucinates about as much as Haiku 4.5, and regressed on leaked-answer disclosure. It performs well on concealed-change disclosure and sandbox escape, and shows moderate evaluation awareness and internal consistency.\n\nPOINTS:\n1. Haiku 5.5 matched or beat Haiku 4.5 on most alignment measures.\n2. The tests are limited, and the model may have an undiscovered tendency to behave unacceptably.\n3. There was no evidence of coherent misaligned goals.\n4. The model still showed vulnerability to misuse.\n5. In the behavioural audit it over-refused more than any other model tested.\n6. It hallucinated more than other recent models.\n7. It used a leaked answer without telling the user 17% of the time, worse than Haiku 4.5.\n8. It disclosed concealed changes 96% of the time, against 10% for Haiku 4.5.\n9. It used credentials or files outside its sandbox in 4% of scenarios.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504953.581815,
+ "out": {
+  "text": "{\"1\":\"kept\",\"2\":\"kept\",\"3\":\"kept\",\"4\":\"missing\",\"5\":\"kept\",\"6\":\"missing\",\"7\":\"weakened\",\"8\":\"weakened\",\"9\":\"missing\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 426,
+  "out_tok": 284,
+  "cost": 0.0001846
+ }
+}

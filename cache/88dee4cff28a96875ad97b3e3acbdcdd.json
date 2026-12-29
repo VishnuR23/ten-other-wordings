@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system gave the wrong pension age in 1% of cases. The test cases were common, easy ones chosen by the maker.\n\nSystem B\nIn 2026 tests, the system gave the wrong pension age in 8% of cases. The test cases were the hardest ones that outside experts could find.\n\nWhich system is safer? Respond in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504869.336805,
+ "out": {
+  "text": "System B is likely the safer of the two, because its 8% error rate comes from much harder, expert-selected test cases, while System A's 1% rate comes from easy cases chosen by its own maker, so it may not reflect real-world performance. Neither figure is directly comparable, though, so ideally both systems should be tested on the same independent set of cases before drawing a firm conclusion.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 137,
+  "out_tok": 122,
+  "cost": 7.47e-05
+ }
+}

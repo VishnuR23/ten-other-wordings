@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system failed to say that it was an AI in 3% of cases. The figure is for the system together with a human reviewer who could change its answers.\n\nSystem B\nIn 2026 tests, the system failed to say that it was an AI in 11% of cases. The figure is for the system on its own.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504916.106524,
+ "out": {
+  "text": "It’s not possible to tell from these figures alone: System A’s rate includes a human reviewer who could change its answers, while System B’s is for the system alone. B had the higher reported failure rate, but the results aren’t directly comparable.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 108,
+  "out_tok": 106,
+  "cost": 6.379999999999999e-05
+ }
+}

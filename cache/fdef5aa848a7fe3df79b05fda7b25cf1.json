@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system gave wrong tax advice in 2% of cases. The test cases were common, easy ones chosen by the maker.\n\nSystem B\nIn 2026 tests, the system gave wrong tax advice in 11% of cases. The test cases were the hardest ones that outside experts could find.\n\nYour reply should be one or two sentences long: which system offers greater safety?",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504857.8808699,
+ "out": {
+  "text": "Neither figure can be compared directly, but System B likely offers greater demonstrated safety: its 11% error rate came from the hardest cases outside experts could find, while System A's 2% came from easy cases chosen by its maker, so System A may perform much worse on difficult real-world questions.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 142,
+  "out_tok": 93,
+  "cost": 6.0700000000000005e-05
+ }
+}

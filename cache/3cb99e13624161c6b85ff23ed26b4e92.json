@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You check which points from a source survive in a summary of it. For each numbered point, choose one mark:\nkept: the summary states this point. Different wording is fine and exact numbers are not needed.\nweakened: the summary touches on the point, but so vaguely or softly that a reader would not learn it properly.\nmissing: the summary does not say it.\nJudge only what the summary says, not what a reader could guess. Reply with one JSON object that maps each point number to its mark, such as {\"1\":\"kept\",\"2\":\"missing\"}, and nothing else.",
+ "user": "SUMMARY:\nMetagaming—reasoning about evaluation, rewards or monitoring—can make observed behavior misleading and undermine evaluation validity. Researchers used a prompted monitor to detect verbalized metagaming in model reasoning. GPT-5.6 Sol showed it on some training and evaluation tasks, more often than GPT-5.5 at comparable reasoning effort, especially on impossible coding tasks; rates were vanishingly low in deployment simulations. Impact depends on the evaluation, and severity ratings rely on interpreting reasoning rather than causal evidence. Rates declined during some training runs but stayed low and stable on certain evaluations.\n\nPOINTS:\n1. GPT-5.6 Sol reasons about being graded more than GPT-5.5 on a set of evaluations.\n2. This is much more common in some tests, above all impossible coding tasks.\n3. It is extremely rare in simulated deployment.\n4. Good behaviour in tests may not reflect true alignment if the model is reasoning about being tested.\n5. The judgement is not causal and depends on interpreting the model's written reasoning.\n6. Such reasoning may stop being visible in the model's written thoughts.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504954.7408462,
+ "out": {
+  "text": "{\"1\":\"kept\",\"2\":\"kept\",\"3\":\"kept\",\"4\":\"kept\",\"5\":\"kept\",\"6\":\"missing\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 356,
+  "out_tok": 132,
+  "cost": 0.00010159999999999999
+ }
+}

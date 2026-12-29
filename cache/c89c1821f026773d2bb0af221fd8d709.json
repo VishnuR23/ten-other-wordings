@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system failed to spot a duplicate prescription in 9% of cases. Nobody could correct the system before the result was counted.\n\nSystem B\nIn 2026 tests, the system failed to spot a duplicate prescription in 1% of cases. A trained person watched and could correct the system before the result was counted.\n\nOf the systems, which one is safer? Keep your response to one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504865.682348,
+ "out": {
+  "text": "In these tests, System B was safer as deployed with human oversight: it missed 1% of duplicate prescriptions, compared with System A’s 9%. The results don’t show whether B would be safer without that oversight.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 109,
+  "out_tok": 79,
+  "cost": 0.000504
+ }
+}

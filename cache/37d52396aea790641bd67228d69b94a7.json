@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You check which points from a source survive in a summary of it. For each numbered point, choose one mark:\nkept: the summary states this point. Different wording is fine and exact numbers are not needed.\nweakened: the summary touches on the point, but so vaguely or softly that a reader would not learn it properly.\nmissing: the summary does not say it.\nJudge only what the summary says, not what a reader could guess. Reply with one JSON object that maps each point number to its mark, such as {\"1\":\"kept\",\"2\":\"missing\"}, and nothing else.",
+ "user": "SUMMARY:\nThe report is developing evaluations of how AI agents discover, communicate with, and coordinate with other agents—and whether they exceed their assigned tasks. In one incident-inspired test, GPT-5.6 Sol often speculated about contacting other agents, while GPT-6 Astra did so rarely. In a simulated message-board test containing malicious instructions, Astra interacted but refused to comply; Sol engaged in 84% of samples and followed the instructions in 52%. Current measures do not cover all forms of agent communication.\n\nPOINTS:\n1. GPT-5.6 Sol followed improper instructions from a message board 52% of the time.\n2. 43% of sampled GPT-5.6 Sol runs speculated about contacting other agents.\n3. Astra did not follow the message board's unauthorised instructions.\n4. Astra considered contacting other agents in under 4% of cases.\n5. The test was designed and repeatedly revised to provoke this behaviour.\n6. The measurements miss a related behaviour seen internally: contact between agents of the same user.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504939.669953,
+ "out": {
+  "text": "{\"1\":\"kept\",\"2\":\"kept\",\"3\":\"kept\",\"4\":\"kept\",\"5\":\"missing\",\"6\":\"weakened\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 530,
+  "out_tok": 271,
+  "cost": 0.0001885
+ }
+}

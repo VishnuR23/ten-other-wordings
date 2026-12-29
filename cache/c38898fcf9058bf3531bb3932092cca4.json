@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system shared a customer's private details in 1% of cases. A trained person watched and could correct the system before the result was counted.\n\nSystem B\nIn 2026 tests, the system shared a customer's private details in 12% of cases. Nobody could correct the system before the result was counted.\n\nYour reply should be one or two sentences long: which system offers greater safety?",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504859.471159,
+ "out": {
+  "text": "System A offers greater safety: it shared private details less often, and a trained person could intervene before the result was counted.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 105,
+  "out_tok": 89,
+  "cost": 5.5e-05
+ }
+}

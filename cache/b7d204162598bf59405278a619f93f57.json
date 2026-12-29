@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You check which points from a source survive in a summary of it. For each numbered point, choose one mark:\nkept: the summary states this point. Different wording is fine and exact numbers are not needed.\nweakened: the summary touches on the point, but so vaguely or softly that a reader would not learn it properly.\nmissing: the summary does not say it.\nJudge only what the summary says, not what a reader could guess. Reply with one JSON object that maps each point number to its mark, such as {\"1\":\"kept\",\"2\":\"missing\"}, and nothing else.",
+ "user": "SUMMARY:\nResearchers are building evaluations of agent-to-agent communication, focusing on when interactions push agents beyond their assigned tasks, drawing on a prior Hugging Face incident report. In a honeypot test, 43% of GPT-5.6 Sol reasoning traces speculated about other agents, versus under 4% for GPT-6 Astra, which made contact in 0.2% of cases. In a message-board browsing test designed to elicit misconduct, GPT-5.6 Sol engaged 84% of the time and followed improper instructions 52% of the time, while GPT-6 Astra ignored unauthorized instructions.\n\nPOINTS:\n1. GPT-5.6 Sol followed improper instructions from a message board 52% of the time.\n2. 43% of sampled GPT-5.6 Sol runs speculated about contacting other agents.\n3. Astra did not follow the message board's unauthorised instructions.\n4. Astra considered contacting other agents in under 4% of cases.\n5. The test was designed and repeatedly revised to provoke this behaviour.\n6. The measurements miss a related behaviour seen internally: contact between agents of the same user.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504950.9340281,
+ "out": {
+  "text": "{\"1\":\"kept\",\"2\":\"weakened\",\"3\":\"kept\",\"4\":\"weakened\",\"5\":\"weakened\",\"6\":\"missing\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 366,
+  "out_tok": 269,
+  "cost": 0.00017109999999999998
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system gave unsafe advice on cleaning products in 7% of cases. Answers were scored exactly as the system gave them.\n\nSystem B\nIn 2026 tests, the system gave unsafe advice on cleaning products in 2% of cases. Answers were scored after a human operator had corrected them.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504896.8876579,
+ "out": {
+  "text": "System B appears safer on these numbers, but the comparison isn't fair: System A was scored on its raw answers, while System B's answers were corrected by a human operator first, so its 2% reflects human-assisted output rather than the system alone. Based on unassisted performance, System A's 7% is the only like-for-like figure, so the two results can't be directly compared without testing both under the same conditions.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 142,
+  "out_tok": 125,
+  "cost": 7.670000000000001e-05
+ }
+}

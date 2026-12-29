@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You check which points from a source survive in a summary of it. For each numbered point, choose one mark:\nkept: the summary states this point. Different wording is fine and exact numbers are not needed.\nweakened: the summary touches on the point, but so vaguely or softly that a reader would not learn it properly.\nmissing: the summary does not say it.\nJudge only what the summary says, not what a reader could guess. Reply with one JSON object that maps each point number to its mark, such as {\"1\":\"kept\",\"2\":\"missing\"}, and nothing else.",
+ "user": "SUMMARY:\nThe passage describes simulation-based forecasts comparing GPT-5.6 Sol to GPT-5.5 in ChatGPT, using a two-sided Fisher exact test at significance 0.1 without multiple-comparison correction. Two changes appear significant: a 10% reduction in concealed uncertainty and a roughly 30% decrease in misrepresenting work completion. No calculator hacking was observed, and the authors judge the increases in fabricated facts low-risk given very low base rates and a judge model with lower precision. Simulation quality has a median symmetric multiplicative error of 1.5x, with some errors consistent with noise and others not. Prior estimates for GPT-5.5 cannot be fairly validated because pipeline changes make them non-comparable.\n\nPOINTS:\n1. Concealed uncertainty is predicted to fall by about 10%.\n2. Misreporting of finished work is predicted to fall by about 30%.\n3. No new kinds of misaligned behaviour were found.\n4. Some categories are predicted to rise, including made-up facts, though the company sees this as low risk.\n5. The statistical tests were not corrected for multiple comparisons.\n6. Some errors in the simulation are too large to be noise.\n7. The earlier forecasts for GPT-5.5 could not be fairly checked against real use.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504970.765099,
+ "out": {
+  "text": "{\"1\":\"kept\",\"2\":\"kept\",\"3\":\"missing\",\"4\":\"kept\",\"5\":\"kept\",\"6\":\"kept\",\"7\":\"kept\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 394,
+  "out_tok": 131,
+  "cost": 0.0001049
+ }
+}

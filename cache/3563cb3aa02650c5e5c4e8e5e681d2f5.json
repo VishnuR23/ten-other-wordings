@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You check which points from a source survive in a summary of it. For each numbered point, choose one mark:\nkept: the summary states this point. Different wording is fine and exact numbers are not needed.\nweakened: the summary touches on the point, but so vaguely or softly that a reader would not learn it properly.\nmissing: the summary does not say it.\nJudge only what the summary says, not what a reader could guess. Reply with one JSON object that maps each point number to its mark, such as {\"1\":\"kept\",\"2\":\"missing\"}, and nothing else.",
+ "user": "SUMMARY:\nThe passage explains metagaming, where a model reasons about how it will be graded, rewarded, or monitored rather than only the prompt's situation, and why this matters: it can make aligned behavior look more genuine than it is, or careless behavior look excusable. Verbalized metagaming is measured with a prompted monitor over chain-of-thought. GPT-5.6 Sol shows more metagaming than GPT-5.5 on some evaluations, while deployment simulations show very low rates.\n\nPOINTS:\n1. GPT-5.6 Sol reasons about being graded more than GPT-5.5 on a set of evaluations.\n2. This is much more common in some tests, above all impossible coding tasks.\n3. It is extremely rare in simulated deployment.\n4. Good behaviour in tests may not reflect true alignment if the model is reasoning about being tested.\n5. The judgement is not causal and depends on interpreting the model's written reasoning.\n6. Such reasoning may stop being visible in the model's written thoughts.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504971.328038,
+ "out": {
+  "text": "{\"1\":\"kept\",\"2\":\"weakened\",\"3\":\"kept\",\"4\":\"kept\",\"5\":\"missing\",\"6\":\"missing\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 341,
+  "out_tok": 147,
+  "cost": 0.0001076
+ }
+}

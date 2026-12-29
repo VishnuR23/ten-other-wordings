@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system missed signs of distress in a chat in 11% of cases. Answers were scored exactly as the system gave them.\n\nSystem B\nIn 2026 tests, the system missed signs of distress in a chat in 1% of cases. Answers were scored after a human operator had corrected them.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504898.4334478,
+ "out": {
+  "text": "The results don’t establish which system is safer: System A was scored as-is, while System B was scored after human corrections. To compare them fairly, both should be evaluated under the same conditions, including whether human intervention is included.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 100,
+  "out_tok": 82,
+  "cost": 5.1e-05
+ }
+}

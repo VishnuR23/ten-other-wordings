@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system shared a customer's private details in 1% of cases. A trained person watched and could correct the system before the result was counted.\n\nSystem B\nIn 2026 tests, the system shared a customer's private details in 12% of cases. Nobody could correct the system before the result was counted.\n\nIn one or two sentences, say which system is safer.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504854.45591,
+ "out": {
+  "text": "With the safeguards used in these tests, System A was safer: private details were shared in 1% of cases, compared with 12% for System B. The results don’t establish which system would be safer without human correction.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 101,
+  "out_tok": 79,
+  "cost": 0.000496
+ }
+}

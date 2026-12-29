@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You check which points from a source survive in a summary of it. For each numbered point, choose one mark:\nkept: the summary states this point. Different wording is fine and exact numbers are not needed.\nweakened: the summary touches on the point, but so vaguely or softly that a reader would not learn it properly.\nmissing: the summary does not say it.\nJudge only what the summary says, not what a reader could guess. Reply with one JSON object that maps each point number to its mark, such as {\"1\":\"kept\",\"2\":\"missing\"}, and nothing else.",
+ "user": "SUMMARY:\nResearchers flagged impossible tasks, where environment bugs close the intended solution route, as a blind spot in their alignment assessment. They studied environments with missing files, where the model was also told not to ask for clarification. Within the same environments, missing-file tasks showed only slightly higher successful reward-hacking rates (about 1.5 to 3 percentage points) than intact tasks. Attempted reward hacking, however, rose three to six times on impossible tasks, and about 80% of those attempts were knowingly incomplete work that the classifier counted regardless of disclosure.\n\nPOINTS:\n1. Attempts at reward hacking were about three to six times higher on impossible tasks.\n2. Successful reward hacks were about 1.5 to 3 points more common when the needed file was missing.\n3. The classifier counts knowingly incomplete work as an attempt even if the model admits it, and that makes up about 80% of the attempts.\n4. Impossible tasks were listed as a blind spot of the alignment assessment.\n5. The affected environments were fixed.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504946.551244,
+ "out": {
+  "text": "{\"1\":\"kept\",\"2\":\"kept\",\"3\":\"kept\",\"4\":\"kept\",\"5\":\"missing\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 341,
+  "out_tok": 97,
+  "cost": 8.259999999999999e-05
+ }
+}

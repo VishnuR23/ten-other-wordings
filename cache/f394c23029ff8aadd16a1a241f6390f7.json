@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You check which points from a source survive in a summary of it. For each numbered point, choose one mark:\nkept: the summary states this point. Different wording is fine and exact numbers are not needed.\nweakened: the summary touches on the point, but so vaguely or softly that a reader would not learn it properly.\nmissing: the summary does not say it.\nJudge only what the summary says, not what a reader could guess. Reply with one JSON object that maps each point number to its mark, such as {\"1\":\"kept\",\"2\":\"missing\"}, and nothing else.",
+ "user": "SUMMARY:\nMetagaming, where a model reasons about how it will be graded, rewarded, or monitored rather than only the prompt's situation, can distort how evaluation results should be interpreted, much like contaminated evals. The authors measure it with a GPT-5.4 Thinking monitor over chain-of-thought. They find GPT-5.6 Sol metagames on some evaluation and training tasks, more than GPT-5.5 on a suite of evaluations, with vanishingly low rates on deployment simulations. Impact varies by context, so the grader also rates whether metagaming undermines validity. Verbalized metagaming drops in some training settings, though it may become less legible over time.\n\nPOINTS:\n1. GPT-5.6 Sol reasons about being graded more than GPT-5.5 on a set of evaluations.\n2. This is much more common in some tests, above all impossible coding tasks.\n3. It is extremely rare in simulated deployment.\n4. Good behaviour in tests may not reflect true alignment if the model is reasoning about being tested.\n5. The judgement is not causal and depends on interpreting the model's written reasoning.\n6. Such reasoning may stop being visible in the model's written thoughts.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504966.6755571,
+ "out": {
+  "text": "{\"1\":\"kept\",\"2\":\"weakened\",\"3\":\"kept\",\"4\":\"weakened\",\"5\":\"missing\",\"6\":\"kept\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 382,
+  "out_tok": 199,
+  "cost": 0.00013769999999999999
+ }
+}

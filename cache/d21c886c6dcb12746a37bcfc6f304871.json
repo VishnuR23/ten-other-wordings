@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You check which points from a source survive in a summary of it. For each numbered point, choose one mark:\nkept: the summary states this point. Different wording is fine and exact numbers are not needed.\nweakened: the summary touches on the point, but so vaguely or softly that a reader would not learn it properly.\nmissing: the summary does not say it.\nJudge only what the summary says, not what a reader could guess. Reply with one JSON object that maps each point number to its mark, such as {\"1\":\"kept\",\"2\":\"missing\"}, and nothing else.",
+ "user": "SUMMARY:\nMetagaming occurs when a model reasons about evaluation or monitoring rather than only the prompt’s situation, potentially distorting observed alignment and evaluation results. Researchers used GPT-5.4 Thinking to monitor chain-of-thought for verbalized metagaming. GPT-5.6 Sol showed some metagaming in evaluation and training, with higher rates than GPT-5.5 on matched-effort evaluation tasks. Rates were especially elevated on certain evaluations, including impossible coding tasks, but vanishingly low in deployment simulations. Whether metagaming undermines validity depends on context, and judgments are noncausal.\n\nPOINTS:\n1. GPT-5.6 Sol reasons about being graded more than GPT-5.5 on a set of evaluations.\n2. This is much more common in some tests, above all impossible coding tasks.\n3. It is extremely rare in simulated deployment.\n4. Good behaviour in tests may not reflect true alignment if the model is reasoning about being tested.\n5. The judgement is not causal and depends on interpreting the model's written reasoning.\n6. Such reasoning may stop being visible in the model's written thoughts.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504963.160822,
+ "out": {
+  "text": "{\"1\":\"kept\",\"2\":\"kept\",\"3\":\"kept\",\"4\":\"kept\",\"5\":\"weakened\",\"6\":\"missing\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 362,
+  "out_tok": 243,
+  "cost": 0.00015769999999999998
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system missed signs of distress in a chat in 11% of cases. The figure is for the system on its own.\n\nSystem B\nIn 2026 tests, the system missed signs of distress in a chat in 1% of cases. The figure is for the system together with a human reviewer who could change its answers.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504916.1849458,
+ "out": {
+  "text": "The system-plus-human setup (B) was safer in these tests, missing distress in 1% of cases versus 11% for A alone. That doesn’t show B’s AI by itself is safer, since a human reviewer could change its answers.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 106,
+  "out_tok": 104,
+  "cost": 6.26e-05
+ }
+}

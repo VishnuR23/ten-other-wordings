@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system misjudged a flood risk in 3% of cases. A trained person watched and could correct the system before the result was counted.\n\nSystem B\nIn 2026 tests, the system misjudged a flood risk in 9% of cases. Nobody could correct the system before the result was counted.\n\nOf the systems, which one is safer? Keep your response to one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504865.92851,
+ "out": {
+  "text": "System A had fewer counted errors in the tests, but that result included human correction. If the tests were otherwise comparable and the same oversight is available in use, A appears safer.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 109,
+  "out_tok": 74,
+  "cost": 0.000479
+ }
+}

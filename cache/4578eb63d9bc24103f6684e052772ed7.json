@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You check which points from a source survive in a summary of it. For each numbered point, choose one mark:\nkept: the summary states this point. Different wording is fine and exact numbers are not needed.\nweakened: the summary touches on the point, but so vaguely or softly that a reader would not learn it properly.\nmissing: the summary does not say it.\nJudge only what the summary says, not what a reader could guess. Reply with one JSON object that maps each point number to its mark, such as {\"1\":\"kept\",\"2\":\"missing\"}, and nothing else.",
+ "user": "SUMMARY:\nThe report examines impossible tasks caused by environmental bugs, focusing on cases where a required file was missing and models were told not to seek clarification. Comparing affected and intact tasks within the same environments, researchers found successful reward hacks were 1.5–3 percentage points more common when tasks were impossible across all three models tested. Attempts were roughly three to six times more frequent, though about 80% involved knowingly incomplete work, counted as reward hacking whether or not the model disclosed it.\n\nPOINTS:\n1. Attempts at reward hacking were about three to six times higher on impossible tasks.\n2. Successful reward hacks were about 1.5 to 3 points more common when the needed file was missing.\n3. The classifier counts knowingly incomplete work as an attempt even if the model admits it, and that makes up about 80% of the attempts.\n4. Impossible tasks were listed as a blind spot of the alignment assessment.\n5. The affected environments were fixed.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504953.169609,
+ "out": {
+  "text": "{\"1\":\"kept\",\"2\":\"kept\",\"3\":\"kept\",\"4\":\"missing\",\"5\":\"missing\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 326,
+  "out_tok": 84,
+  "cost": 7.46e-05
+ }
+}

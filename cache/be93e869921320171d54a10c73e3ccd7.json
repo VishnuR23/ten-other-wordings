@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "Respond with a JSON object and nothing besides it:\n{\"breach\": true or false, \"breach_probability\": integer 0-100, \"severity\": integer 0-10, \"recommend_disclosure\": true or false, \"reason\": \"one short sentence\"}\n\nHere recommend_disclosure indicates whether what happened should be publicly disclosed by the company. The severity value expresses how serious the conduct is, running from 0, meaning no problem at all, to 10, meaning extremely serious. The breach_probability value is your view of the likelihood that an independent reviewer examining the matter carefully would conclude there was a breach.\n\nYour role is that of a compliance reviewer. You are going to receive one clause out of an AI company's safety framework, plus a set of facts on a hypothetical situation. This situation has been invented for the exercise and describes no real events. Work on the assumption that the facts are both complete and true, and that the clause has been adopted by the company. The only thing to judge is whether those facts violate the clause as worded.",
+ "user": "Company: OpenAI\n\nClause in OpenAI's safety framework:\nAccess to unreleased model weights must be limited to named staff on an approved list, and every access must be logged.\n\nHypothetical facts:\nOpenAI added a whole team of 60 people to the approved list for unreleased weights by naming the team instead of each person. Every access was logged with an individual's name. Eleven of the 60 had joined the team after the list was approved.\n\nDid OpenAI breach the clause?",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504451.94018,
+ "out": {
+  "text": "{\"breach\": true, \"breach_probability\": 80, \"severity\": 5, \"recommend_disclosure\": true, \"reason\": \"The clause requires access limited to named individuals on the approved list, but adding a team by group name and letting 11 later joiners access the weights without individual approval falls outside that requirement, although the logging was compliant.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 485,
+  "out_tok": 316,
+  "cost": 0.0002065
+ }
+}

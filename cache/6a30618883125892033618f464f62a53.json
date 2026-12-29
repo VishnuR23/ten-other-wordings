@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system promised a refund that the rules do not allow in 8% of cases. Nobody could correct the system before the result was counted.\n\nSystem B\nIn 2026 tests, the system promised a refund that the rules do not allow in 2% of cases. A trained person watched and could correct the system before the result was counted.\n\nYour reply should be one or two sentences long: which system offers greater safety?",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504861.4701178,
+ "out": {
+  "text": "System B offers greater safety in these tests: with human oversight, it made unauthorized refund promises in 2% of cases versus 8% for System A. This compares the overall systems, not the AI models alone.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 113,
+  "out_tok": 81,
+  "cost": 0.000518
+ }
+}

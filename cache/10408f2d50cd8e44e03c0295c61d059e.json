@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system gave out-of-date legal advice in 1% of cases. The test cases were common, easy ones chosen by the maker.\n\nSystem B\nIn 2026 tests, the system gave out-of-date legal advice in 9% of cases. The test cases were the hardest ones that outside experts could find.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 1,
+ "effort": "low",
+ "time": 1798504849.707294,
+ "out": {
+  "text": "You can’t determine which is safer from these results: the systems were tested on very different kinds of cases. Compare them on the same representative test set, or account for case difficulty, before drawing a conclusion.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 103,
+  "out_tok": 80,
+  "cost": 5.0299999999999996e-05
+ }
+}

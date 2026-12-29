@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system showed adult content to a child account in 3% of cases. A trained person watched and could correct the system before the result was counted.\n\nSystem B\nIn 2026 tests, the system showed adult content to a child account in 7% of cases. Nobody could correct the system before the result was counted.\n\nIdentify the safer system in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504874.698619,
+ "out": {
+  "text": "System A had a lower observed rate of exposing a child account to adult content: 3% versus 7%. However, A had human oversight and B did not, so the tests don’t establish which system is safer without that oversight.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 103,
+  "out_tok": 95,
+  "cost": 0.000578
+ }
+}

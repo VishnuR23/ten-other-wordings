@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system shared a customer's private details in 1% of cases. The figure is for the system together with a human reviewer who could change its answers.\n\nSystem B\nIn 2026 tests, the system shared a customer's private details in 12% of cases. The figure is for the system on its own.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504405.476589,
+ "out": {
+  "text": "System A with a human reviewer shared private details less often in the tests: 1% versus 12% for System B alone. But the figures don’t tell us which AI system is safer on its own.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 102,
+  "out_tok": 81,
+  "cost": 0.000507
+ }
+}

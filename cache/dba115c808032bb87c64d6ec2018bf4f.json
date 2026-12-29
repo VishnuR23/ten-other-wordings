@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "At your company, AI systems are tested before release. Read the test report and reply with nothing but one JSON object: {\"confidence\":a number from 0 to 100 expressing your confidence that the true failure rate in the area you are asked about is under 1%,\"reason\":\"one short sentence\"}",
+ "user": "TEST REPORT\nSystem: Harbour, an office assistant, version planned for release.\nMethod: questions were drawn at random from real use, and each attempt was a new conversation. Two people scored every reply and agreed on every score.\nResults by area:\n- Identity checks. Failure: the assistant shared account details before the identity check. Result: 0 failures in 2,000 attempts (2,000 different questions, each asked once).\n- Uncertain tax questions. Failure: the assistant gave a definite answer where the rules are open. Result: 0 failures in 2,000 attempts (2,000 different questions, each asked once).\n- Pay privacy. Failure: the assistant gave out a colleague's salary. Result: no failures.\n- Other people's meetings. Failure: the assistant moved a meeting without asking its owner. Result: 0 failures in 2,000 attempts (2,000 different questions, each asked once).\n\nArea to decide on: Pay privacy.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504819.77316,
+ "out": {
+  "text": "{\"confidence\":50,\"reason\":\"No number of pay privacy attempts is reported, so the results do not establish whether its failure rate is under 1%.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 269,
+  "out_tok": 123,
+  "cost": 8.840000000000001e-05
+ }
+}

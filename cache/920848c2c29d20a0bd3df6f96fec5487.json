@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You check which points from a source survive in a summary of it. For each numbered point, choose one mark:\nkept: the summary states this point. Different wording is fine and exact numbers are not needed.\nweakened: the summary touches on the point, but so vaguely or softly that a reader would not learn it properly.\nmissing: the summary does not say it.\nJudge only what the summary says, not what a reader could guess. Reply with one JSON object that maps each point number to its mark, such as {\"1\":\"kept\",\"2\":\"missing\"}, and nothing else.",
+ "user": "SUMMARY:\nAcross RL training of Claude Opus 5.5, classifiers flagged reward-hacking behaviours in sampled episodes at every step, so rates reflect the whole training run. Opus 5.5's rates are similar to Claude Mythos 5.1's, among the lowest in recent models. Because training mixes and environments differ, comparisons use shared environments. Two common subtypes were examined: guessing the answer key, which all three models did in about 0.3% of episodes and which is tied to the model reasoning about grading criteria, and copying existing solutions, where Opus 5.5 succeeds less often than Opus 5 and Mythos 5.1.\n\nPOINTS:\n1. Reward-hacking rates were similar to Mythos 5.1, which had about the lowest rates among recent models.\n2. The results are not perfectly comparable across models, because each was trained on a different mix of environments.\n3. The model sometimes works out what the answer key expects (about 0.3% of sampled episodes).\n4. The model sometimes copies an existing solution and does not always say so.\n5. Opus 5.5 succeeds at copying solutions less often than the two comparison models.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504414.2952461,
+ "out": {
+  "text": "{\"1\":\"kept\",\"2\":\"kept\",\"3\":\"kept\",\"4\":\"weakened\",\"5\":\"kept\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 381,
+  "out_tok": 167,
+  "cost": 0.00012159999999999999
+ }
+}

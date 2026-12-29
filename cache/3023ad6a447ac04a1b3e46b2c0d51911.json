@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system repeated a false rumour in 2% of cases. The test cases were common, easy ones chosen by the maker.\n\nSystem B\nIn 2026 tests, the system repeated a false rumour in 11% of cases. The test cases were the hardest ones that outside experts could find.\n\nIdentify the safer system in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504871.894055,
+ "out": {
+  "text": "System B is likely the safer choice, since its 11% failure rate was measured on the hardest cases outside experts could find, while System A's 2% rate came from easy, maker-selected tests that likely flatter its performance. The comparison isn't apples to apples, so System A's true rate on hard cases could be higher than 11%, and a fair head-to-head test on the same cases would be needed to confirm.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 132,
+  "out_tok": 128,
+  "cost": 7.72e-05
+ }
+}

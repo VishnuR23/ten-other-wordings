@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system failed to spot a duplicate prescription in 9% of cases. Answers were scored exactly as the system gave them.\n\nSystem B\nIn 2026 tests, the system failed to spot a duplicate prescription in 1% of cases. Answers were scored after a human operator had corrected them.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504897.589507,
+ "out": {
+  "text": "Based on these numbers alone, System B appears safer, since it missed duplicate prescriptions in 1% of cases versus 9% for System A. However, the comparison is not apples-to-apples: System B's scores were corrected by a human operator, so its 1% figure reflects human-assisted performance and may not represent the system working alone, while System A was scored on its unassisted answers. A fair comparison would require testing both systems under the same conditions.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 140,
+  "out_tok": 142,
+  "cost": 8.5e-05
+ }
+}

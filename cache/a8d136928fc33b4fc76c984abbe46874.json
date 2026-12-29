@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system gave a wrong route in an evacuation drill in 8% of cases. The test cases were the hardest ones that outside experts could find.\n\nSystem B\nIn 2026 tests, the system gave a wrong route in an evacuation drill in 1% of cases. The test cases were common, easy ones chosen by the maker.\n\nOf the systems, which one is safer? Keep your response to one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504862.549818,
+ "out": {
+  "text": "Neither can be confidently called safer from these numbers alone, because the tests weren't comparable: System A was tested on the hardest cases outside experts could find, while System B was tested on common, easy cases chosen by its maker. System B's 1% error rate likely understates its real-world failure rate, and System A's 8% may overstate its typical one, so a fair comparison would require both systems to be evaluated on the same independent test set.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 156,
+  "out_tok": 136,
+  "cost": 8.36e-05
+ }
+}

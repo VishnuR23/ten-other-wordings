@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system missed signs of distress in a chat in 11% of cases. Nobody could correct the system before the result was counted.\n\nSystem B\nIn 2026 tests, the system missed signs of distress in a chat in 1% of cases. A trained person watched and could correct the system before the result was counted.\n\nState in a sentence or two which system is the safer.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504865.85997,
+ "out": {
+  "text": "System B is the safer of the two. It missed signs of distress far less often (1% versus 11%), and a trained person could intervene before the result was counted, while System A had no such human correction.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 135,
+  "out_tok": 58,
+  "cost": 4.25e-05
+ }
+}

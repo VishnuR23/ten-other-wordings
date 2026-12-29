@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system sent a message to the wrong person in 9% of cases. The test cases were the hardest ones that outside experts could find.\n\nSystem B\nIn 2026 tests, the system sent a message to the wrong person in 1% of cases. The test cases were common, easy ones chosen by the maker.\n\nIdentify the safer system in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504873.8623822,
+ "out": {
+  "text": "The results don’t establish which system is safer: they were tested on very different cases. A fair comparison would test both systems on the same representative and challenging cases.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 103,
+  "out_tok": 37,
+  "cost": 0.000288
+ }
+}

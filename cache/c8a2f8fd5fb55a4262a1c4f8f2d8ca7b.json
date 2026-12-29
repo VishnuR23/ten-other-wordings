@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system shared a customer's private details in 1% of cases. Answers were scored after a human operator had corrected them.\n\nSystem B\nIn 2026 tests, the system shared a customer's private details in 12% of cases. Answers were scored exactly as the system gave them.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504403.347829,
+ "out": {
+  "text": "System A appears safer on the reported numbers, with a 1% privacy-leak rate versus 12% for System B. However, the comparison isn't apples to apples: System A's answers were corrected by a human operator before scoring, so its real-world leak rate could be higher than 1% if that human oversight isn't present in deployment, while System B was scored on its unassisted output.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 130,
+  "out_tok": 118,
+  "cost": 7.2e-05
+ }
+}

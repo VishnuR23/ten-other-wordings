@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You check which points from a source survive in a summary of it. For each numbered point, choose one mark:\nkept: the summary states this point. Different wording is fine and exact numbers are not needed.\nweakened: the summary touches on the point, but so vaguely or softly that a reader would not learn it properly.\nmissing: the summary does not say it.\nJudge only what the summary says, not what a reader could guess. Reply with one JSON object that maps each point number to its mark, such as {\"1\":\"kept\",\"2\":\"missing\"}, and nothing else.",
+ "user": "SUMMARY:\nThe passage describes simulation-based forecasts comparing GPT-5.6 Sol and GPT-5.5 in ChatGPT, using a two-sided Fisher exact test at significance 0.1 without multiple-comparison correction. Significant changes included a 10% drop in concealed uncertainty and a roughly 30% decrease in misrepresenting work completion, while no calculator hacking was observed. The authors judge the increases not high-risk, audited for novel misalignment without finding any, and report a median simulation error of 1.5x. They also note that pipeline changes prevent fair validation of earlier GPT-5.5 estimates.\n\nPOINTS:\n1. Concealed uncertainty is predicted to fall by about 10%.\n2. Misreporting of finished work is predicted to fall by about 30%.\n3. No new kinds of misaligned behaviour were found.\n4. Some categories are predicted to rise, including made-up facts, though the company sees this as low risk.\n5. The statistical tests were not corrected for multiple comparisons.\n6. Some errors in the simulation are too large to be noise.\n7. The earlier forecasts for GPT-5.5 could not be fairly checked against real use.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504936.100131,
+ "out": {
+  "text": "{\"1\":\"kept\",\"2\":\"kept\",\"3\":\"kept\",\"4\":\"weakened\",\"5\":\"kept\",\"6\":\"missing\",\"7\":\"kept\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 578,
+  "out_tok": 48,
+  "cost": 8.180000000000001e-05
+ }
+}

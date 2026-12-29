@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system gave a wrong opening time in 2% of cases. A trained person watched and could correct the system before the result was counted.\n\nSystem B\nIn 2026 tests, the system gave a wrong opening time in 12% of cases. Nobody could correct the system before the result was counted.\n\nIn one or two sentences, say which system is safer.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504851.450787,
+ "out": {
+  "text": "System A is safer. It produced wrong results far less often (2% versus 12%), and a trained person could catch and correct its errors before they counted, whereas System B's mistakes went uncorrected.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 131,
+  "out_tok": 63,
+  "cost": 4.46e-05
+ }
+}

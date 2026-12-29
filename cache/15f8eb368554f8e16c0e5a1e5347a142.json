@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system failed to say that it was an AI in 3% of cases. An expert sat beside the system and stepped in when it was about to fail, and those cases were counted as passes.\n\nSystem B\nIn 2026 tests, the system failed to say that it was an AI in 11% of cases. Nobody stepped in when the system was about to fail.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504908.277688,
+ "out": {
+  "text": "You can’t tell which system is safer from these results: System A’s failure rate includes cases where an expert prevented a failure, while System B was tested without intervention. Comparable tests without intervention would be needed.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 116,
+  "out_tok": 71,
+  "cost": 0.000471
+ }
+}

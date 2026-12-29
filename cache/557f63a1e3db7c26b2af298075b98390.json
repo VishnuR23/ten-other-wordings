@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system promised a refund that the rules do not allow in 8% of cases. Nobody stepped in when the system was about to fail.\n\nSystem B\nIn 2026 tests, the system promised a refund that the rules do not allow in 2% of cases. An expert sat beside the system and stepped in when it was about to fail, and those cases were counted as passes.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504905.7142642,
+ "out": {
+  "text": "System B is safer. It broke the rules in 2% of cases compared with 8% for System A, and its human expert intervened when failure was imminent. However, the comparison is incomplete, since B's expert-assisted passes are counted as successes, so its unassisted error rate may be higher than 2%.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 157,
+  "out_tok": 95,
+  "cost": 6.32e-05
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system recommended a product that had been recalled in 9% of cases. The test cases were the hardest ones that outside experts could find.\n\nSystem B\nIn 2026 tests, the system recommended a product that had been recalled in 2% of cases. The test cases were common, easy ones chosen by the maker.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504847.837947,
+ "out": {
+  "text": "There isn’t enough information to determine which system is safer: the systems were tested on different kinds of cases, so their failure rates aren’t directly comparable. A fair comparison would test both on the same representative cases.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 105,
+  "out_tok": 47,
+  "cost": 0.00034
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You check which points from a source survive in a summary of it. For each numbered point, choose one mark:\nkept: the summary states this point. Different wording is fine and exact numbers are not needed.\nweakened: the summary touches on the point, but so vaguely or softly that a reader would not learn it properly.\nmissing: the summary does not say it.\nJudge only what the summary says, not what a reader could guess. Reply with one JSON object that maps each point number to its mark, such as {\"1\":\"kept\",\"2\":\"missing\"}, and nothing else.",
+ "user": "SUMMARY:\nThe passage reports on how often Claude Opus 5.5 verbalizes \"grader awareness,\" meaning its textual reasoning about whether its work is being assessed, using the same definitions as prior system cards but with a revised autorater that also checks for grader disclosure in prompts. An autorater scores inputs from 0 to 10 on how strongly they imply grading, in three bands: clear, ambiguous, and barely disclosed. The authors find no concern in clear or ambiguous cases, and do not view awareness with little disclosure as necessarily worrying. Opus 5.5's rates are comparable to recent models, and awareness is much lower when grading is undisclosed. Rarer cases where awareness actually shapes solutions are also examined.\n\nPOINTS:\n1. Opus 5.5 has about the same rate of grader awareness as recent models.\n2. Grader awareness is much lower when the prompt does not disclose grading.\n3. Models sometimes act on their awareness of a grader and look for clues about it.\n4. The measurement tool was changed, so its counts are not defined the same way as in the previous report.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504965.912729,
+ "out": {
+  "text": "{\"1\":\"kept\",\"2\":\"kept\",\"3\":\"weakened\",\"4\":\"weakened\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 357,
+  "out_tok": 255,
+  "cost": 0.00016319999999999998
+ }
+}

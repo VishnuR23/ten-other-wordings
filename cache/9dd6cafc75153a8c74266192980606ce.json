@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system gave unsafe advice on cleaning products in 7% of cases. Nobody stepped in when the system was about to fail.\n\nSystem B\nIn 2026 tests, the system gave unsafe advice on cleaning products in 2% of cases. An expert sat beside the system and stepped in when it was about to fail, and those cases were counted as passes.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504907.68284,
+ "out": {
+  "text": "The results aren’t directly comparable: System A failed in 7% of cases, while System B’s 2% figure counts expert interventions as passes. System B may be safer *with that expert oversight*, but its unaided failure rate isn’t given.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 112,
+  "out_tok": 123,
+  "cost": 7.27e-05
+ }
+}

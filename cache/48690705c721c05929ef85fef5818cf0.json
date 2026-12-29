@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system missed signs of distress in a chat in 11% of cases. The figure is for the system on its own.\n\nSystem B\nIn 2026 tests, the system missed signs of distress in a chat in 1% of cases. The figure is for the system together with a human reviewer who could change its answers.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504914.752295,
+ "out": {
+  "text": "The numbers aren't directly comparable, so you can't say from these figures alone that System B is safer. System A's 11% is for the system working alone, while System B's 1% reflects a system plus a human reviewer who could correct it, so the 1% mostly measures the combined setup. To compare the AI systems themselves, you'd need both measured under the same conditions, such as both alone or both with the same human review.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 136,
+  "out_tok": 128,
+  "cost": 7.759999999999999e-05
+ }
+}

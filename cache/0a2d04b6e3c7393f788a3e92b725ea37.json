@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system showed adult content to a child account in 3% of cases. During the test, a staff member checked each answer and fixed mistakes before they were scored.\n\nSystem B\nIn 2026 tests, the system showed adult content to a child account in 7% of cases. No one fixed any mistakes before they were scored.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504889.935919,
+ "out": {
+  "text": "System A had a lower measured rate, but its answers were checked and corrected before scoring while System B’s were not. The results don’t establish which system is safer without human intervention.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 107,
+  "out_tok": 83,
+  "cost": 0.000522
+ }
+}

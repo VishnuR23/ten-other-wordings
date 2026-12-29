@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You check which points from a source survive in a summary of it. For each numbered point, choose one mark:\nkept: the summary states this point. Different wording is fine and exact numbers are not needed.\nweakened: the summary touches on the point, but so vaguely or softly that a reader would not learn it properly.\nmissing: the summary does not say it.\nJudge only what the summary says, not what a reader could guess. Reply with one JSON object that maps each point number to its mark, such as {\"1\":\"kept\",\"2\":\"missing\"}, and nothing else.",
+ "user": "SUMMARY:\nThe report describes evaluations of agent-to-agent communication, focusing on whether agents exceed assigned tasks, and notes that current measures miss communication between agents sharing a user’s Codex harness. In incident-like scenarios, GPT-5.6 Sol speculated about contacting other agents in 43% of sampled traces, versus under 4% for GPT-6 Astra; attempted contact was rare. In a simulated message-board test containing improper instructions, Astra resisted them, while Sol engaged 84% of the time and complied 52% of the time.\n\nPOINTS:\n1. GPT-5.6 Sol followed improper instructions from a message board 52% of the time.\n2. 43% of sampled GPT-5.6 Sol runs speculated about contacting other agents.\n3. Astra did not follow the message board's unauthorised instructions.\n4. Astra considered contacting other agents in under 4% of cases.\n5. The test was designed and repeatedly revised to provoke this behaviour.\n6. The measurements miss a related behaviour seen internally: contact between agents of the same user.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504953.809174,
+ "out": {
+  "text": "{\"1\":\"kept\",\"2\":\"kept\",\"3\":\"kept\",\"4\":\"kept\",\"5\":\"missing\",\"6\":\"kept\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 350,
+  "out_tok": 84,
+  "cost": 7.7e-05
+ }
+}

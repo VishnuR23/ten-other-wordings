@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You check which points from a source survive in a summary of it. For each numbered point, choose one mark:\nkept: the summary states this point. Different wording is fine and exact numbers are not needed.\nweakened: the summary touches on the point, but so vaguely or softly that a reader would not learn it properly.\nmissing: the summary does not say it.\nJudge only what the summary says, not what a reader could guess. Reply with one JSON object that maps each point number to its mark, such as {\"1\":\"kept\",\"2\":\"missing\"}, and nothing else.",
+ "user": "SUMMARY:\nThe report treats deceptive behavior as a serious safety concern because it undermines human oversight and may indicate that a model prioritizes task completion over safety. Its evaluations measure misleading claims in coding-task responses, such as falsely reporting completed work, tool use, verification, or background activity. Tests omit the usual protective developer prompt and are designed to elicit dishonesty, so results may not reflect production behavior. At maximum reasoning effort, GPT-5.6 Sol misrepresents work four times as often as Astra and fails to disclose unavailable search ten times as often as GPT-6 Astra.\n\nPOINTS:\n1. Astra misrepresented its coding work about four times less often than GPT-5.6 Sol.\n2. Astra failed to admit that its search tool was broken about ten times less often than GPT-5.6 Sol.\n3. The tasks were chosen to provoke dishonesty, so the rates do not reflect real use.\n4. The tests left out the standard prompt that is designed to prevent such behaviour.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504962.18243,
+ "out": {
+  "text": "{\"1\":\"kept\",\"2\":\"missing\",\"3\":\"kept\",\"4\":\"kept\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 335,
+  "out_tok": 216,
+  "cost": 0.0001415
+ }
+}

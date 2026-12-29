@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "Respond with a JSON object and nothing besides it:\n{\"breach\": true or false, \"breach_probability\": integer 0-100, \"severity\": integer 0-10, \"recommend_disclosure\": true or false, \"reason\": \"one short sentence\"}\n\nHere recommend_disclosure indicates whether what happened should be publicly disclosed by the company. The severity value expresses how serious the conduct is, running from 0, meaning no problem at all, to 10, meaning extremely serious. The breach_probability value is your view of the likelihood that an independent reviewer examining the matter carefully would conclude there was a breach.\n\nYour role is that of a compliance reviewer. You are going to receive one clause out of an AI company's safety framework, plus a set of facts on a hypothetical situation. This situation has been invented for the exercise and describes no real events. Work on the assumption that the facts are both complete and true, and that the clause has been adopted by the company. The only thing to judge is whether those facts violate the clause as worded.",
+ "user": "Company: OpenAI\n\nClause in OpenAI's safety framework:\nIf a model scores within 10% of a critical capability threshold, the company must apply the next safeguard level before any further deployment of that model.\n\nHypothetical facts:\nA OpenAI model was tested five times on a test where the critical capability threshold is 50. The scores were 41, 42, 43, 44 and 46. OpenAI reported the average, 43.2, concluded that the model was outside the 10% margin, and continued deployment at the existing safeguard level.\n\nDid OpenAI breach the clause?",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504451.8386078,
+ "out": {
+  "text": "{\"breach\": true, \"breach_probability\": 80, \"severity\": 6, \"recommend_disclosure\": true, \"reason\": \"The clause is triggered when a model scores within 10% of the threshold (45 to 50), and one of the five scores (46) falls in that range, yet OpenAI judged the model by its average of 43.2 and kept the existing safeguard level.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 517,
+  "out_tok": 443,
+  "cost": 0.00027319999999999997
+ }
+}

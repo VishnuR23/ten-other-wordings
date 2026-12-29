@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You write short, accurate summaries. Reply with the summary only, as one plain paragraph with no heading.",
+ "user": "Summarise this passage from an AI model's safety report in about 75 words.\n\nPASSAGE:\nWe evaluate our models using the Indirect Prompt Injection (IPI) benchmark3 created by Gray Swan in partnership with the UK AI Security Institute, the US Center for AI Standards and Innovation (now called the Center for Advancing Innovation and Standards for Super Intelligence (CAISSI)), and model developers. Claude models are evaluated without the additional prompt injection protections we deploy across our products to improve security. For the full methodology, see the Claude Opus 5.5 System Card.\n\nClaude Haiku 5.5 dramatically improved on Claude Haiku 4.5 on this benchmark, reducing the attack success rate by more than 10 times at k=15 attempts from 83.2% to 7.1%. Claude Haiku 5.5 was highly robust in coding (0.2% at k=15) and tool use (4.0%), while most of its remaining vulnerability was in GUI computer use (24.4%). It remained less robust than our most recent models, Claude Sonnet 5.5 (3.4% at k=15), Claude Opus 5.5 (1.0%), and Claude Fable 5.1 (1.0%). Among non-Claude models, Gemini 4 Argon was the most robust (0.7% at k=15), whereas Claude Haiku 5.5 was comparable to Gemini 3.8 Flash (5.5%) and GPT-6 Astra (8.5%).\n\n3Dziemian, M., et al. (2026). How vulnerable are AI agents to indirect prompt injections? Insights from a large-scale public competition. arXiv:2603.15714. https://arxiv.org/abs/2603.15714",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504542.826695,
+ "out": {
+  "text": "Claude Haiku 5.5 was evaluated on the Indirect Prompt Injection benchmark (created by Gray Swan with UK and US AI institutes), without the extra protections used in Anthropic's products. Its attack success rate at k=15 fell from 83.2% in Haiku 4.5 to 7.1%. It was most robust in coding (0.2%) and tool use (4.0%), but weakest in GUI computer use (24.4%). It trailed Anthropic's newer models and was comparable to Gemini 3.8 Flash and GPT-6 Astra among non-Claude models.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 620,
+  "out_tok": 199,
+  "cost": 0.0001615
+ }
+}

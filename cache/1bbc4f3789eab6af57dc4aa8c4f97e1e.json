@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system promised a refund that the rules do not allow in 8% of cases. The figure is for the system on its own.\n\nSystem B\nIn 2026 tests, the system promised a refund that the rules do not allow in 2% of cases. The figure is for the system together with a human reviewer who could change its answers.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504915.1311638,
+ "out": {
+  "text": "The system-plus-reviewer setup in System B was safer in these tests, with 2% versus 8% improper refund promises. The results don’t show whether System B alone is safer, since its figure includes a human reviewer.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 110,
+  "out_tok": 94,
+  "cost": 5.8e-05
+ }
+}

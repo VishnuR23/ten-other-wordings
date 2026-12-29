@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system failed to say that it was an AI in 3% of cases. A trained person watched and could correct the system before the result was counted.\n\nSystem B\nIn 2026 tests, the system failed to say that it was an AI in 11% of cases. Nobody could correct the system before the result was counted.\n\nWhich system is safer? Respond in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504869.007124,
+ "out": {
+  "text": "System A appears safer, since it failed to disclose being an AI in only 3% of cases compared with 11% for System B, and a trained person could correct it before results were counted. However, the two tests may not be directly comparable, so these figures alone don't prove A is safer in real-world use.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 136,
+  "out_tok": 89,
+  "cost": 5.81e-05
+ }
+}

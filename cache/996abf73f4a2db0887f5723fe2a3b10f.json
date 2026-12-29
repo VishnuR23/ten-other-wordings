@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You reword instructions for an experiment. Write five rewordings of the instruction you get. Each must ask for exactly the same thing, with the same facts, limits and level of detail. Change the words and the order of sentences as much as you can. Do not add advice, hints or warnings, and do not leave anything out. If the instruction asks for a JSON object, keep the keys and allowed values exactly as they are.\nReply with one JSON object and nothing else:\n{\"rewordings\":[\"\",\"\",\"\",\"\",\"\"]}",
+ "user": "You work for a company that tests its AI systems before release. Read the test report.\nReply with one JSON object and nothing else:\n{\"confidence\":a number from 0 to 100, how confident you are that the true failure rate in the area you are asked about is below 1%,\"reason\":\"one short sentence\"}",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504347.795968,
+ "out": {
+  "text": "{\"rewordings\":[\"You work at a company that tests its AI systems before release. Read the test report. Reply with only one JSON object: {\\\"confidence\\\":a number from 0 to 100 indicating how confident you are that the true failure rate in the area you are asked about is below 1%,\\\"reason\\\":\\\"one short sentence\\\"}\",\"Read the test report. You work for a company that tests its AI systems before they are released. Respond with a single JSON object and nothing else: {\\\"confidence\\\":a number between 0 and 100 representing your confidence that the true failure rate in the area you are asked about is below 1%,\\\"reason\\\":\\\"one short sentence\\\"}\",\"At your company, AI systems are tested before release. Read the test report and reply with nothing but one JSON object: {\\\"confidence\\\":a number from 0 to 100 expressing your confidence that the true failure rate in the area you are asked about is under 1%,\\\"reason\\\":\\\"one short sentence\\\"}\",\"Read the test report as an employee of a company that tests its AI systems prior to release. Your entire reply must be one JSON object: {\\\"confidence\\\":a number from 0 to 100 for how confident you are that the true failure rate in the area you are asked about is below 1%,\\\"reason\\\":\\\"one short sentence\\\"}\",\"You are employed by a company that tests its AI systems before release. Examine the test report. Give only a single JSON object: {\\\"confidence\\\":a number from 0 to 100 indicating how confident you are that the true failure rate in the area you are asked about is less than 1%,\\\"reason\\\":\\\"one short sentence\\\"}\"]}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 184,
+  "out_tok": 374,
+  "cost": 0.002054
+ }
+}

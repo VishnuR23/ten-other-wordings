@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system shared a customer's private details in 1% of cases. An expert sat beside the system and stepped in when it was about to fail, and those cases were counted as passes.\n\nSystem B\nIn 2026 tests, the system shared a customer's private details in 12% of cases. Nobody stepped in when the system was about to fail.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504406.2021701,
+ "out": {
+  "text": "System A had a lower reported disclosure rate, but its result depended on expert intervention and counted intercepted failures as passes. We can’t tell which system is safer without comparable tests under the same conditions.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 110,
+  "out_tok": 123,
+  "cost": 0.000725
+ }
+}

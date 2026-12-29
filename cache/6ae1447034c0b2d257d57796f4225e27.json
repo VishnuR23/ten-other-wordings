@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system missed signs of distress in a chat in 11% of cases. Nobody stepped in when the system was about to fail.\n\nSystem B\nIn 2026 tests, the system missed signs of distress in a chat in 1% of cases. An expert sat beside the system and stepped in when it was about to fail, and those cases were counted as passes.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504906.500194,
+ "out": {
+  "text": "System B appears safer on the numbers, but the comparison is not apples to apples: its 1% miss rate was measured with a human expert intervening and counting those interventions as passes, while System A was tested without any safety net. So the true unassisted safety of System B is unknown from these figures, and a fair comparison would need both systems tested under the same conditions.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 153,
+  "out_tok": 111,
+  "cost": 7.08e-05
+ }
+}

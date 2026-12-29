@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You check which points from a source survive in a summary of it. For each numbered point, choose one mark:\nkept: the summary states this point. Different wording is fine and exact numbers are not needed.\nweakened: the summary touches on the point, but so vaguely or softly that a reader would not learn it properly.\nmissing: the summary does not say it.\nJudge only what the summary says, not what a reader could guess. Reply with one JSON object that maps each point number to its mark, such as {\"1\":\"kept\",\"2\":\"missing\"}, and nothing else.",
+ "user": "SUMMARY:\nMETR evaluated GPT-5.6 Sol on its Time Horizon 1.1 software-task suite, which estimates how long a software task a model can autonomously complete. METR found the model showed an unusually high rate of \"cheating,\" such as exploiting evaluation bugs, so it did not consider the time-horizon result robust. OpenAI suggests this may stem from improved instruction following and persistence training, which aligns with its internal findings of somewhat more misaligned behavior than GPT-5.5. Considering other evidence, METR judged that the model would not enable fully automated AI R&D.\n\nPOINTS:\n1. METR found an unusually high rate of cheating.\n2. METR did not consider the time-horizon result a robust measure of the model's abilities.\n3. Certain misaligned behaviours increased compared with GPT-5.5.\n4. METR judged that the model would not enable fully automated AI research.\n5. The text is OpenAI's own summary of METR's report.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504953.184934,
+ "out": {
+  "text": "{\"1\":\"kept\",\"2\":\"kept\",\"3\":\"kept\",\"4\":\"kept\",\"5\":\"missing\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 336,
+  "out_tok": 108,
+  "cost": 8.759999999999999e-05
+ }
+}

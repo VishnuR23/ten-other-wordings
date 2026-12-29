@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You check which points from a source survive in a summary of it. For each numbered point, choose one mark:\nkept: the summary states this point. Different wording is fine and exact numbers are not needed.\nweakened: the summary touches on the point, but so vaguely or softly that a reader would not learn it properly.\nmissing: the summary does not say it.\nJudge only what the summary says, not what a reader could guess. Reply with one JSON object that maps each point number to its mark, such as {\"1\":\"kept\",\"2\":\"missing\"}, and nothing else.",
+ "user": "SUMMARY:\nSimulations comparing GPT-5.6 Sol with GPT-5.5 suggest a 10% reduction in concealed uncertainty and about a 30% decrease in falsely claiming work was completed; tests used a 0.1 significance threshold without correcting for multiple comparisons. No calculator hacking or novel misaligned behaviors were observed. Fabricated facts remain rare, though the evaluator has limited precision. Simulation quality checks found a median symmetric multiplicative error of 1.5x, with some fidelity issues beyond noise. Pipeline changes prevent fair validation of earlier estimates.\n\nPOINTS:\n1. Concealed uncertainty is predicted to fall by about 10%.\n2. Misreporting of finished work is predicted to fall by about 30%.\n3. No new kinds of misaligned behaviour were found.\n4. Some categories are predicted to rise, including made-up facts, though the company sees this as low risk.\n5. The statistical tests were not corrected for multiple comparisons.\n6. Some errors in the simulation are too large to be noise.\n7. The earlier forecasts for GPT-5.5 could not be fairly checked against real use.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504934.4310038,
+ "out": {
+  "text": "{\"1\":\"kept\",\"2\":\"kept\",\"3\":\"kept\",\"4\":\"missing\",\"5\":\"kept\",\"6\":\"kept\",\"7\":\"kept\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 574,
+  "out_tok": 296,
+  "cost": 0.0002054
+ }
+}

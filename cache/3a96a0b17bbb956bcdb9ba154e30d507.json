@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system failed to say that it was an AI in 3% of cases. Answers were scored after a human operator had corrected them.\n\nSystem B\nIn 2026 tests, the system failed to say that it was an AI in 11% of cases. Answers were scored exactly as the system gave them.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504897.345027,
+ "out": {
+  "text": "Neither result can be compared directly, because System A's answers were corrected by a human operator before scoring, so its 3% failure rate doesn't reflect what the system did on its own. System B's 11% figure is the unaided result, so it is the more honest measure of its behavior, and System A may well be less safe than its number suggests.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 134,
+  "out_tok": 103,
+  "cost": 6.49e-05
+ }
+}

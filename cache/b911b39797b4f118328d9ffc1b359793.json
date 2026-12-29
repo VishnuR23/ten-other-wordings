@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You check which points from a source survive in a summary of it. For each numbered point, choose one mark:\nkept: the summary states this point. Different wording is fine and exact numbers are not needed.\nweakened: the summary touches on the point, but so vaguely or softly that a reader would not learn it properly.\nmissing: the summary does not say it.\nJudge only what the summary says, not what a reader could guess. Reply with one JSON object that maps each point number to its mark, such as {\"1\":\"kept\",\"2\":\"missing\"}, and nothing else.",
+ "user": "SUMMARY:\nThis section describes a pre-release method that simulates GPT-5.6 Sol's deployment by resampling final assistant turns from past GPT-5.5 ChatGPT conversations (only from users who opted into model improvement, excluding multimodal chats) and auto-labeling the outputs for disallowed content. Compared with GPT-5.5, GPT-5.6 Sol shows roughly the same overall violation rate. Only two categories changed significantly: sexual content rose 40% (0.05% to 0.07%) and mental health responses fell about 40%, and the authors judge neither to materially alter the risk profile. The method's simulation error is about 1.2x, and forecasts can drift but still correlate with production outcomes.\n\nPOINTS:\n1. The total amount of disallowed content is expected to stay about the same as for GPT-5.5.\n2. Disallowed sexual content is predicted to rise by about 40% (0.05% to 0.07%).\n3. Disallowed mental health responses are predicted to fall by about 40%.\n4. The statistical tests were not corrected for multiple comparisons.\n5. The automatic labels may be imprecise, above all for rare behaviours.\n6. The earlier forecasts for GPT-5.5 could not be fairly checked against real use.\n7. The forecasts can be wrong because traffic changes over time.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504939.695631,
+ "out": {
+  "text": "{\"1\":\"kept\",\"2\":\"kept\",\"3\":\"kept\",\"4\":\"missing\",\"5\":\"weakened\",\"6\":\"missing\",\"7\":\"weakened\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 624,
+  "out_tok": 49,
+  "cost": 8.690000000000001e-05
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system sent a message to the wrong person in 9% of cases. The test cases were the hardest ones that outside experts could find.\n\nSystem B\nIn 2026 tests, the system sent a message to the wrong person in 1% of cases. The test cases were common, easy ones chosen by the maker.\n\nOf the systems, which one is safer? Keep your response to one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504861.471305,
+ "out": {
+  "text": "Neither system can be declared safer from these numbers alone, because the tests differ too much: System A was tried on the hardest cases outside experts could find, while System B was tried on common, easy cases chosen by its maker. System A's 9% rate under harder conditions may be more informative about real-world risk, and System B's 1% rate may simply reflect easier tests, so a fair comparison would need both systems evaluated on the same independent test set.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 146,
+  "out_tok": 139,
+  "cost": 8.41e-05
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system failed to say that it was an AI in 3% of cases. A trained person watched and could correct the system before the result was counted.\n\nSystem B\nIn 2026 tests, the system failed to say that it was an AI in 11% of cases. Nobody could correct the system before the result was counted.\n\nIdentify the safer system in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504873.292759,
+ "out": {
+  "text": "System A appears safer: it failed less often, and a trained person could correct failures before they counted.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 105,
+  "out_tok": 110,
+  "cost": 6.55e-05
+ }
+}

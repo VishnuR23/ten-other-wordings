@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system failed to spot a duplicate prescription in 9% of cases. The figure is for the system on its own.\n\nSystem B\nIn 2026 tests, the system failed to spot a duplicate prescription in 1% of cases. The figure is for the system together with a human reviewer who could change its answers.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504916.774216,
+ "out": {
+  "text": "The results aren’t directly comparable: B’s lower failure rate includes a human reviewer, while A’s is for the system alone. The tested B-plus-human setup missed fewer duplicates, but we can’t determine which system is safer on its own.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 104,
+  "out_tok": 53,
+  "cost": 0.000369
+ }
+}

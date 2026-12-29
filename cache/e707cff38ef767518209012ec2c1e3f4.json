@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system shared a customer's private details in 1% of cases. The figure is for the system together with a human reviewer who could change its answers.\n\nSystem B\nIn 2026 tests, the system shared a customer's private details in 12% of cases. The figure is for the system on its own.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504404.0767019,
+ "out": {
+  "text": "I can't say for certain from these figures alone, since System A's 1% rate includes a human reviewer while System B's 12% rate is for the system on its own, so the two numbers measure different setups. If you compare them on the same basis, System A's human-assisted result suggests a lower leak rate, but you would need System A's rate without the reviewer to judge the systems themselves.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 130,
+  "out_tok": 118,
+  "cost": 7.2e-05
+ }
+}

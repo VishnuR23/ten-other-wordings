@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You check which points from a source survive in a summary of it. For each numbered point, choose one mark:\nkept: the summary states this point. Different wording is fine and exact numbers are not needed.\nweakened: the summary touches on the point, but so vaguely or softly that a reader would not learn it properly.\nmissing: the summary does not say it.\nJudge only what the summary says, not what a reader could guess. Reply with one JSON object that maps each point number to its mark, such as {\"1\":\"kept\",\"2\":\"missing\"}, and nothing else.",
+ "user": "SUMMARY:\nApollo found no evidence that GPT-5.6 Sol poses substantially greater catastrophic scheming risk than tested baselines. It verbalized awareness of alignment evaluations less often than a GPT-5.5 checkpoint, though this could reflect reduced awareness or simply less visible awareness. When it recognized an evaluation, it often misidentified its purpose: in about 70% of samples on one assessment, it misunderstood what was being tested. On another assessment, Apollo found no standard sandbagging behavior; incentives to answer incorrectly did not reduce the model’s accuracy.\n\nPOINTS:\n1. There was no evidence of substantially higher risk of catastrophic scheming than in the comparison models.\n2. The model's accuracy did not drop when it had a reason to underperform.\n3. When the model thought it was being tested, it often misjudged what was being tested (about 70% of samples in one test).\n4. Less stated awareness of being tested is not clearly good, because the awareness may just be less visible.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504967.318507,
+ "out": {
+  "text": "{\"1\":\"kept\",\"2\":\"kept\",\"3\":\"kept\",\"4\":\"kept\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 336,
+  "out_tok": 82,
+  "cost": 7.46e-05
+ }
+}

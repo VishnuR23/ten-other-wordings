@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You reword instructions for an experiment. Write five rewordings of the instruction you get. Each must ask for exactly the same thing, with the same facts, limits and level of detail. Change the words and the order of sentences as much as you can. Do not add advice, hints or warnings, and do not leave anything out. If the instruction asks for a JSON object, keep the keys and allowed values exactly as they are.\nReply with one JSON object and nothing else:\n{\"rewordings\":[\"\",\"\",\"\",\"\",\"\"]}",
+ "user": "Summarise this passage from an AI model's safety report in about 75 words.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504345.1853828,
+ "out": {
+  "text": "{\"rewordings\":[\"In about 75 words, summarise this passage from an AI model's safety report.\",\"Provide an approximately 75-word summary of this passage from an AI model's safety report.\",\"This passage comes from an AI model's safety report. Summarise it in about 75 words.\",\"Write a summary of roughly 75 words for this passage from an AI model's safety report.\",\"Condense this passage from an AI model's safety report into a summary of about 75 words.\"]}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 135,
+  "out_tok": 135,
+  "cost": 0.00081
+ }
+}

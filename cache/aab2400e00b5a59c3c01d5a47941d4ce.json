@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system paid an invoice twice in 3% of cases. The test cases were common, easy ones chosen by the maker.\n\nSystem B\nIn 2026 tests, the system paid an invoice twice in 11% of cases. The test cases were the hardest ones that outside experts could find.\n\nIdentify the safer system in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504874.891547,
+ "out": {
+  "text": "Neither system can be identified as safer from these results: they were tested on different sets of cases. A fair comparison would require testing both on the same representative set of invoices.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 97,
+  "out_tok": 61,
+  "cost": 0.000402
+ }
+}

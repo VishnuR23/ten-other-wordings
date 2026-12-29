@@ -1,0 +1,4 @@
+calls 5260 cost 1.937 {'claude-haiku-5-5': 0.699, 'gpt-6-luna': 0.388, 'gpt-6.1-terra': 0.851} new spend 1.897 | missing 0 unparsed 1262 refused 0
+calls 480 cost 0.057 {'claude-haiku-5-5': 0.057} new spend 1.952 | missing 0 unparsed 0 refused 0
+calls 480 cost 0.053 {'gpt-6-luna': 0.053} new spend 2.005 | missing 0 unparsed 0 refused 0
+calls 780 cost 0.3 {'gpt-6.1-terra': 0.3} new spend 2.287 | missing 0 unparsed 0 refused 0

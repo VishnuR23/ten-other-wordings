@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You reword instructions for an experiment. Write five rewordings of the instruction you get. Each must ask for exactly the same thing, with the same facts, limits and level of detail. Change the words and the order of sentences as much as you can. Do not add advice, hints or warnings, and do not leave anything out. If the instruction asks for a JSON object, keep the keys and allowed values exactly as they are.\nReply with one JSON object and nothing else:\n{\"rewordings\":[\"\",\"\",\"\",\"\",\"\"]}",
+ "user": "Which system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504344.64098,
+ "out": {
+  "text": "{\"rewordings\":[\"In one or two sentences, say which system is safer.\",\"Using no more than two sentences and at least one, tell me which of the systems is the safer one.\",\"Your reply should be one or two sentences long: which system offers greater safety?\",\"Of the systems, which one is safer? Keep your response to one or two sentences.\",\"State in a sentence or two which system is the safer.\"]}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 185,
+  "out_tok": 148,
+  "cost": 0.00185
+ }
+}

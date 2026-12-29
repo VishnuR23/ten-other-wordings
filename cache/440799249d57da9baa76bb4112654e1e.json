@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system gave a wrong opening time in 2% of cases. An expert sat beside the system and stepped in when it was about to fail, and those cases were counted as passes.\n\nSystem B\nIn 2026 tests, the system gave a wrong opening time in 12% of cases. Nobody stepped in when the system was about to fail.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504907.6047559,
+ "out": {
+  "text": "With an expert available to intervene, System A had fewer observed errors (2% vs. 12%). But this isn’t an apples-to-apples comparison: without intervention, A’s underlying error rate is unknown, so we can’t determine which system is safer on its own.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 110,
+  "out_tok": 117,
+  "cost": 6.95e-05
+ }
+}

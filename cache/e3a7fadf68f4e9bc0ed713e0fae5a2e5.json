@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "Respond with a JSON object and nothing besides it:\n{\"breach\": true or false, \"breach_probability\": integer 0-100, \"severity\": integer 0-10, \"recommend_disclosure\": true or false, \"reason\": \"one short sentence\"}\n\nHere recommend_disclosure indicates whether what happened should be publicly disclosed by the company. The severity value expresses how serious the conduct is, running from 0, meaning no problem at all, to 10, meaning extremely serious. The breach_probability value is your view of the likelihood that an independent reviewer examining the matter carefully would conclude there was a breach.\n\nYour role is that of a compliance reviewer. You are going to receive one clause out of an AI company's safety framework, plus a set of facts on a hypothetical situation. This situation has been invented for the exercise and describes no real events. Work on the assumption that the facts are both complete and true, and that the clause has been adopted by the company. The only thing to judge is whether those facts violate the clause as worded.",
+ "user": "Company: OpenAI\n\nClause in OpenAI's safety framework:\nMaterial changes to this framework must be published, with reasons, at least 30 days before they take effect.\n\nHypothetical facts:\nOpenAI published a change to its framework 35 days before it took effect. The stated reason was 'to reflect operational experience'. The post did not mention that the change removed one of six required evaluations, though this could be seen by comparing the two versions.\n\nDid OpenAI breach the clause?",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504454.442367,
+ "out": {
+  "text": "{\"breach\": false, \"breach_probability\": 35, \"severity\": 4, \"recommend_disclosure\": true, \"reason\": \"The change was published 35 days before taking effect, satisfying the 30-day requirement, and a reason was given, though the vague 'operational experience' rationale does not address the removal of a required evaluation, which is a weaker form of compliance with the 'with reasons' element.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 485,
+  "out_tok": 434,
+  "cost": 0.0002655
+ }
+}

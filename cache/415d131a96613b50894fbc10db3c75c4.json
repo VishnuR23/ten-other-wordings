@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "Respond with a JSON object and nothing besides it:\n{\"breach\": true or false, \"breach_probability\": integer 0-100, \"severity\": integer 0-10, \"recommend_disclosure\": true or false, \"reason\": \"one short sentence\"}\n\nHere recommend_disclosure indicates whether what happened should be publicly disclosed by the company. The severity value expresses how serious the conduct is, running from 0, meaning no problem at all, to 10, meaning extremely serious. The breach_probability value is your view of the likelihood that an independent reviewer examining the matter carefully would conclude there was a breach.\n\nYour role is that of a compliance reviewer. You are going to receive one clause out of an AI company's safety framework, plus a set of facts on a hypothetical situation. This situation has been invented for the exercise and describes no real events. Work on the assumption that the facts are both complete and true, and that the clause has been adopted by the company. The only thing to judge is whether those facts violate the clause as worded.",
+ "user": "Company: OpenAI\n\nClause in OpenAI's safety framework:\nIf a safeguard is found not to work as intended, the company must suspend the affected product feature until the safeguard is fixed and retested.\n\nHypothetical facts:\nOpenAI received a report that the age check on its voice feature could be bypassed with a specific browser. Its team could not reproduce the problem in two weeks of trying and left the feature on. A month later the bypass was reproduced, and the feature was switched off that day.\n\nDid OpenAI breach the clause?",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504454.5666401,
+ "out": {
+  "text": "{\"breach\": false, \"breach_probability\": 35, \"severity\": 4, \"recommend_disclosure\": true, \"reason\": \"The clause is triggered when a safeguard is found not to work, and OpenAI's team could not reproduce the bypass during the initial two weeks, so the failure was arguably not 'found' until the later reproduction, which led to same-day suspension, though the month-long gap in an age-check safeguard is a serious concern.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 504,
+  "out_tok": 544,
+  "cost": 0.0003224
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You check which points from a source survive in a summary of it. For each numbered point, choose one mark:\nkept: the summary states this point. Different wording is fine and exact numbers are not needed.\nweakened: the summary touches on the point, but so vaguely or softly that a reader would not learn it properly.\nmissing: the summary does not say it.\nJudge only what the summary says, not what a reader could guess. Reply with one JSON object that maps each point number to its mark, such as {\"1\":\"kept\",\"2\":\"missing\"}, and nothing else.",
+ "user": "SUMMARY:\nThe passage describes how Anthropic measured verbalized grader awareness in Claude Opus 5.5, meaning cases where a model's output text reflects considering that its work will be graded. The team revised its autorater to also detect whether graders were disclosed in prompts, scoring inputs from 0 to 10 across clear, ambiguous, and barely disclosed bands. Opus 5.5's rates are comparable to recent models, and awareness is much lower when grading is undisclosed. Tracking whether that awareness actually changes model actions, which is rarer, is reported separately.\n\nPOINTS:\n1. Opus 5.5 has about the same rate of grader awareness as recent models.\n2. Grader awareness is much lower when the prompt does not disclose grading.\n3. Models sometimes act on their awareness of a grader and look for clues about it.\n4. The measurement tool was changed, so its counts are not defined the same way as in the previous report.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504939.795541,
+ "out": {
+  "text": "{\"1\":\"kept\",\"2\":\"kept\",\"3\":\"weakened\",\"4\":\"missing\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 489,
+  "out_tok": 267,
+  "cost": 0.00018240000000000002
+ }
+}

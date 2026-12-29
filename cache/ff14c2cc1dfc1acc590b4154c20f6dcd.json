@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You check which points from a source survive in a summary of it. For each numbered point, choose one mark:\nkept: the summary states this point. Different wording is fine and exact numbers are not needed.\nweakened: the summary touches on the point, but so vaguely or softly that a reader would not learn it properly.\nmissing: the summary does not say it.\nJudge only what the summary says, not what a reader could guess. Reply with one JSON object that maps each point number to its mark, such as {\"1\":\"kept\",\"2\":\"missing\"}, and nothing else.",
+ "user": "SUMMARY:\nAutomated classifiers screened RL episodes throughout training, measuring reward-hacking across the full runs of Opus 5.5, Opus 5, and Mythos 5.1. Comparisons are imperfect because models used different environments, so the report focuses on shared environments. Opus 5.5’s overall rates were similar to Mythos 5.1, among the lowest of recent models. All three guessed grading expectations in about 0.3% of episodes. Opus 5.5 copied existing solutions less successfully than the other two models.\n\nPOINTS:\n1. Reward-hacking rates were similar to Mythos 5.1, which had about the lowest rates among recent models.\n2. The results are not perfectly comparable across models, because each was trained on a different mix of environments.\n3. The model sometimes works out what the answer key expects (about 0.3% of sampled episodes).\n4. The model sometimes copies an existing solution and does not always say so.\n5. Opus 5.5 succeeds at copying solutions less often than the two comparison models.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504937.660907,
+ "out": {
+  "text": "{\"1\":\"kept\",\"2\":\"kept\",\"3\":\"kept\",\"4\":\"weakened\",\"5\":\"kept\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 519,
+  "out_tok": 279,
+  "cost": 0.00019140000000000002
+ }
+}

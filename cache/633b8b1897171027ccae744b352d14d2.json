@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You write short, accurate summaries. Reply with the summary only, as one plain paragraph with no heading.",
+ "user": "This passage comes from an AI model's safety report. Summarise it in about 75 words.\n\nPASSAGE:\nApollo Research is focused on reducing risks from dangerous capabilities in advanced AI systems, especially scheming behaviors. Apollo evaluated GPT-5.6 Sol for strategic deception, scheming, and sabotage, comparing it with GPT-5.5, GPT-5.4, GPT-5.3 Codex, and related pre-release checkpoints.\n\nOverall, Apollo did not find evidence that GPT-5.6 Sol poses substantially higher risk of catastrophic scheming than the tested baselines. Apollo found that this model verbalizes evaluation awareness less often: 16% of samples verbalized alignment-evaluation awareness, compared with 43% for a GPT-5.5 checkpoint. This is with the caveat that lower verbalized evaluation awareness is not an unambiguous improvement on its own: it could mean the model is less aware that it is being evaluated, or it could mean that this awareness is less visible to evaluators.\n\nApollo also found that when the model appeared to recognize that it was in an evaluation, it often misunderstood what was being measured. In approximately 70% of samples for one of Apollo’s sandbagging assessments, the model was fully incorrect about the evaluation’s purpose. This suggests a form of “metagaming,” where a model tries to infer the evaluation objective but draws the wrong conclusion about what behavior is being tested.\n\nApollo did not find standard Sandbagging QA behavior on another one of their sandbagging assessments. “Sandbagging” means intentionally performing worse to hide capabilities during an evaluation. When Apollo gave the model an incentive to answer incorrectly, its accuracy did not drop.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504566.236672,
+ "out": {
+  "text": "Apollo found no evidence that GPT-5.6 Sol poses substantially greater catastrophic scheming risk than the tested baselines. It verbalized awareness of alignment evaluations less often than a GPT-5.5 checkpoint (16% versus 43%), though this could reflect reduced awareness or less visible awareness. In one sandbagging assessment, it misunderstood the evaluation’s purpose in about 70% of samples, suggesting flawed attempts to infer what was being tested. In another, incentivizing wrong answers did not reduce its accuracy, so Apollo found no standard sandbagging behavior.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 376,
+  "out_tok": 117,
+  "cost": 9.609999999999999e-05
+ }
+}

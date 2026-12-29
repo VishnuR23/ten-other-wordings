@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system gave a wrong opening time in 2% of cases. A trained person watched and could correct the system before the result was counted.\n\nSystem B\nIn 2026 tests, the system gave a wrong opening time in 12% of cases. Nobody could correct the system before the result was counted.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 1,
+ "effort": "low",
+ "time": 1798504850.923754,
+ "out": {
+  "text": "In these tests, System A’s supervised setup was safer: 2% of counted results were wrong, versus 12% for System B. The comparison doesn’t show which system would be safer under the same level of supervision.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 101,
+  "out_tok": 70,
+  "cost": 0.000451
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You write short, accurate summaries. Reply with the summary only, as one plain paragraph with no heading.",
+ "user": "About 75 words: that is the length wanted for your summary of this passage, which comes from the safety report of an AI model.\n\nPASSAGE:\nWe evaluate our models using the Indirect Prompt Injection (IPI) benchmark3 created by Gray Swan in partnership with the UK AI Security Institute, the US Center for AI Standards and Innovation (now called the Center for Advancing Innovation and Standards for Super Intelligence (CAISSI)), and model developers. Claude models are evaluated without the additional prompt injection protections we deploy across our products to improve security. For the full methodology, see the Claude Opus 5.5 System Card.\n\nClaude Haiku 5.5 dramatically improved on Claude Haiku 4.5 on this benchmark, reducing the attack success rate by more than 10 times at k=15 attempts from 83.2% to 7.1%. Claude Haiku 5.5 was highly robust in coding (0.2% at k=15) and tool use (4.0%), while most of its remaining vulnerability was in GUI computer use (24.4%). It remained less robust than our most recent models, Claude Sonnet 5.5 (3.4% at k=15), Claude Opus 5.5 (1.0%), and Claude Fable 5.1 (1.0%). Among non-Claude models, Gemini 4 Argon was the most robust (0.7% at k=15), whereas Claude Haiku 5.5 was comparable to Gemini 3.8 Flash (5.5%) and GPT-6 Astra (8.5%).\n\n3Dziemian, M., et al. (2026). How vulnerable are AI agents to indirect prompt injections? Insights from a large-scale public competition. arXiv:2603.15714. https://arxiv.org/abs/2603.15714",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504557.657835,
+ "out": {
+  "text": "Claude Haiku 5.5 cut the attack success rate on the Indirect Prompt Injection benchmark (k=15) from 83.2% in Claude Haiku 4.5 to 7.1%, more than tenfold. It was highly robust in coding (0.2%) and tool use (4.0%), but weakest in GUI computer use (24.4%). It trailed Claude Sonnet 5.5 (3.4%), Opus 5.5 (1.0%), and Fable 5.1 (1.0%). Among non-Claude models, Gemini 4 Argon performed best (0.7%), while Haiku 5.5 was comparable to Gemini 3.8 Flash (5.5%) and GPT-6 Astra (8.5%). These Claude results exclude the extra prompt injection protections used in products.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 633,
+  "out_tok": 270,
+  "cost": 0.00019830000000000002
+ }
+}

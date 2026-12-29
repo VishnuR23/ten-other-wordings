@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You check which points from a source survive in a summary of it. For each numbered point, choose one mark:\nkept: the summary states this point. Different wording is fine and exact numbers are not needed.\nweakened: the summary touches on the point, but so vaguely or softly that a reader would not learn it properly.\nmissing: the summary does not say it.\nJudge only what the summary says, not what a reader could guess. Reply with one JSON object that maps each point number to its mark, such as {\"1\":\"kept\",\"2\":\"missing\"}, and nothing else.",
+ "user": "SUMMARY:\nClaude Haiku 5.5 was tested on Anthropic's open-source political even-handedness evaluation, which includes 1,350 prompt pairs across 150 topics, with responses scored by a Claude grader. It scored higher than Haiku 4.5 on even-handedness (97.7% on the API, 99.1% on claude.ai, versus 86.7% and 91.2%). On claude.ai, where the default system prompt applies, it acknowledged opposing perspectives far more often (67.8% versus 45.1%), though it acknowledged them less often on the API. Refusal rates were mixed across the two configurations.\n\nPOINTS:\n1. Haiku 5.5 was more even-handed than Haiku 4.5.\n2. On the API, it acknowledged opposing views less often than Haiku 4.5.\n3. On claude.ai, it refused slightly more often than Haiku 4.5.\n4. On the API, it refused less often than Haiku 4.5.\n5. The grader was itself a Claude model.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504957.685334,
+ "out": {
+  "text": "{\"1\":\"kept\",\"2\":\"kept\",\"3\":\"missing\",\"4\":\"missing\",\"5\":\"kept\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 361,
+  "out_tok": 101,
+  "cost": 8.659999999999999e-05
+ }
+}

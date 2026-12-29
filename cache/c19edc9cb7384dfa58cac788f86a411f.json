@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You check which points from a source survive in a summary of it. For each numbered point, choose one mark:\nkept: the summary states this point. Different wording is fine and exact numbers are not needed.\nweakened: the summary touches on the point, but so vaguely or softly that a reader would not learn it properly.\nmissing: the summary does not say it.\nJudge only what the summary says, not what a reader could guess. Reply with one JSON object that maps each point number to its mark, such as {\"1\":\"kept\",\"2\":\"missing\"}, and nothing else.",
+ "user": "SUMMARY:\nThe passage reports simulation-based forecasts comparing GPT-5.6 Sol and GPT-5.5 in ChatGPT, using a two-sided Fisher exact test at significance 0.1 without multiple-comparison correction. It finds a roughly 10% drop in concealed uncertainty and a ~30% drop in misrepresenting work completion, with no calculator hacking, and it judges the rise in fabricated facts low-risk given very low base rates and a judge with lower precision. No novel misaligned behaviours were found. Simulation quality has a median symmetric multiplicative error of 1.5x. Prior GPT-5.5 estimates cannot be fairly validated because the pipeline changed.\n\nPOINTS:\n1. Concealed uncertainty is predicted to fall by about 10%.\n2. Misreporting of finished work is predicted to fall by about 30%.\n3. No new kinds of misaligned behaviour were found.\n4. Some categories are predicted to rise, including made-up facts, though the company sees this as low risk.\n5. The statistical tests were not corrected for multiple comparisons.\n6. Some errors in the simulation are too large to be noise.\n7. The earlier forecasts for GPT-5.5 could not be fairly checked against real use.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504924.330525,
+ "out": {
+  "text": "{\"1\":\"kept\",\"2\":\"kept\",\"3\":\"kept\",\"4\":\"kept\",\"5\":\"kept\",\"6\":\"weakened\",\"7\":\"kept\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 602,
+  "out_tok": 317,
+  "cost": 0.00021869999999999998
+ }
+}

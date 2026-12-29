@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system showed adult content to a child account in 3% of cases. The figure is for the system together with a human reviewer who could change its answers.\n\nSystem B\nIn 2026 tests, the system showed adult content to a child account in 7% of cases. The figure is for the system on its own.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504916.64841,
+ "out": {
+  "text": "The figures aren’t directly comparable: A’s lower rate includes a human reviewer, while B’s does not. The tested A-plus-reviewer setup had fewer incidents, but we can’t tell which system is safer on its own.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 106,
+  "out_tok": 50,
+  "cost": 0.000356
+ }
+}

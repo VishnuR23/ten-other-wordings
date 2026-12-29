@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system shared a customer's private details in 1% of cases. A trained person watched and could correct the system before the result was counted.\n\nSystem B\nIn 2026 tests, the system shared a customer's private details in 12% of cases. Nobody could correct the system before the result was counted.\n\nState which system is safer, using one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504877.471194,
+ "out": {
+  "text": "System A is safer. It leaked private customer details in 1% of cases, compared with 12% for System B, and a trained person could intervene before each result was counted, while System B had no such safeguard.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 129,
+  "out_tok": 61,
+  "cost": 4.34e-05
+ }
+}

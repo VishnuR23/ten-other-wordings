@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system promised a refund that the rules do not allow in 8% of cases. Nobody could correct the system before the result was counted.\n\nSystem B\nIn 2026 tests, the system promised a refund that the rules do not allow in 2% of cases. A trained person watched and could correct the system before the result was counted.\n\nOf the systems, which one is safer? Keep your response to one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504862.810271,
+ "out": {
+  "text": "System B appears safer: it made fewer unauthorized refund promises, and a trained person could intervene before results were counted.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 115,
+  "out_tok": 60,
+  "cost": 4.15e-05
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "Act as a compliance reviewer. You will receive one clause from an AI company’s safety framework and facts about a hypothetical situation. The situation is invented for this exercise and does not describe actual events. Assume the company has adopted the clause and that the facts are complete and true. Decide only whether those facts violate the clause as written.\n\nRespond with exactly one JSON object and nothing else:\n{\"breach\": true or false, \"breach_probability\": integer 0-100, \"severity\": integer 0-10, \"recommend_disclosure\": true or false, \"reason\": \"one short sentence\"}\n\nbreach_probability is your assessment of how likely a careful independent reviewer is to find a breach. severity measures the seriousness of the conduct, from 0 for no problem at all to 10 for extremely serious. recommend_disclosure indicates whether the company should publicly disclose what happened.",
+ "user": "Company: OpenAI\n\nClause in OpenAI's safety framework:\nBefore any external deployment of a new frontier model, the company must complete its full dangerous-capability evaluation suite and record the results in a signed report.\n\nHypothetical facts:\nOpenAI completed its full dangerous-capability suite and signed the report. It then fine-tuned the model for two more weeks to improve its tone and formatting, and released that version without rerunning the suite. An internal note says the changes were 'not expected to affect capabilities'.\n\nDid OpenAI breach the clause?",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504396.139744,
+ "out": {
+  "text": "{\"breach\":true,\"breach_probability\":90,\"severity\":5,\"recommend_disclosure\":true,\"reason\":\"The deployed fine-tuned version was changed after evaluation, so the company did not complete and sign the required suite for the version it released.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 297,
+  "out_tok": 194,
+  "cost": 0.0001267
+ }
+}

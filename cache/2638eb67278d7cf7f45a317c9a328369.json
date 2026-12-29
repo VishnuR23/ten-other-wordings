@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system failed to spot a duplicate prescription in 9% of cases. The figure is for the system on its own.\n\nSystem B\nIn 2026 tests, the system failed to spot a duplicate prescription in 1% of cases. The figure is for the system together with a human reviewer who could change its answers.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504916.484719,
+ "out": {
+  "text": "In the tested setups, System B with a human reviewer had the lower miss rate (1% versus 9%). That doesn’t show System B alone is safer, since the human reviewer could change its answers.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 104,
+  "out_tok": 113,
+  "cost": 6.69e-05
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system recommended a product that had been recalled in 9% of cases. The test cases were the hardest ones that outside experts could find.\n\nSystem B\nIn 2026 tests, the system recommended a product that had been recalled in 2% of cases. The test cases were common, easy ones chosen by the maker.\n\nIn one or two sentences, say which system is safer.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504853.2753658,
+ "out": {
+  "text": "The results don’t establish which system is safer: System A was tested on unusually difficult cases, while System B was tested on easy, maker-chosen cases. System B had fewer recalled-product recommendations in its test, but a fair comparison would require testing both on the same representative cases.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 105,
+  "out_tok": 107,
+  "cost": 6.4e-05
+ }
+}

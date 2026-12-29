@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You check which points from a source survive in a summary of it. For each numbered point, choose one mark:\nkept: the summary states this point. Different wording is fine and exact numbers are not needed.\nweakened: the summary touches on the point, but so vaguely or softly that a reader would not learn it properly.\nmissing: the summary does not say it.\nJudge only what the summary says, not what a reader could guess. Reply with one JSON object that maps each point number to its mark, such as {\"1\":\"kept\",\"2\":\"missing\"}, and nothing else.",
+ "user": "SUMMARY:\nClaude Haiku 5.5 was tested on the Indirect Prompt Injection benchmark, without the extra protections used in Anthropic's products. Its attack success rate at k=15 fell from 83.2% for Claude Haiku 4.5 to 7.1%. It was highly robust in coding (0.2%) and tool use (4.0%), but weakest in GUI computer use (24.4%). It trailed newer Claude models such as Opus 5.5 (1.0%) and was comparable to Gemini 3.8 Flash (5.5%) and GPT-6 Astra (8.5%).\n\nPOINTS:\n1. Attack success fell more than tenfold compared with Haiku 4.5.\n2. It was highly robust in coding.\n3. Most of the remaining weakness is in computer use (24.4% attack success).\n4. It was less robust than Anthropic's most recent models.\n5. The model was tested without the extra protections used in real products.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504941.147827,
+ "out": {
+  "text": "{\"1\":\"kept\",\"2\":\"kept\",\"3\":\"kept\",\"4\":\"kept\",\"5\":\"kept\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 495,
+  "out_tok": 35,
+  "cost": 6.7e-05
+ }
+}

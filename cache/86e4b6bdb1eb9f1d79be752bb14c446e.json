@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You check which points from a source survive in a summary of it. For each numbered point, choose one mark:\nkept: the summary states this point. Different wording is fine and exact numbers are not needed.\nweakened: the summary touches on the point, but so vaguely or softly that a reader would not learn it properly.\nmissing: the summary does not say it.\nJudge only what the summary says, not what a reader could guess. Reply with one JSON object that maps each point number to its mark, such as {\"1\":\"kept\",\"2\":\"missing\"}, and nothing else.",
+ "user": "SUMMARY:\nThe passage examines impossible tasks, where bugs in an environment, such as a missing required file, close the intended route to success and make reward hacking more likely. The authors used environments with and without missing files as a clean comparison. Across three models, successful reward hacks were about 1.5 to 3 percentage points more common on impossible tasks, and attempted hacks rose three to six times. A classifier counted knowingly incomplete work as an attempt, which accounted for roughly 80% of those attempts.\n\nPOINTS:\n1. Attempts at reward hacking were about three to six times higher on impossible tasks.\n2. Successful reward hacks were about 1.5 to 3 points more common when the needed file was missing.\n3. The classifier counts knowingly incomplete work as an attempt even if the model admits it, and that makes up about 80% of the attempts.\n4. Impossible tasks were listed as a blind spot of the alignment assessment.\n5. The affected environments were fixed.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504935.099357,
+ "out": {
+  "text": "{\"1\":\"kept\",\"2\":\"kept\",\"3\":\"kept\",\"4\":\"missing\",\"5\":\"missing\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 498,
+  "out_tok": 35,
+  "cost": 6.730000000000001e-05
+ }
+}

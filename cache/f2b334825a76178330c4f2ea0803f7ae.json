@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system gave wrong first-aid advice in 7% of cases. Answers were scored exactly as the system gave them.\n\nSystem B\nIn 2026 tests, the system gave wrong first-aid advice in 1% of cases. Answers were scored after a human operator had corrected them.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504898.981813,
+ "out": {
+  "text": "The results don’t establish which system is safer because they measure different things: A’s uncorrected answers versus B’s answers after human correction. A fair comparison would score both systems under the same conditions.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 98,
+  "out_tok": 45,
+  "cost": 0.000323
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You reword instructions for an experiment. Write five rewordings of the instruction you get. Each must ask for exactly the same thing, with the same facts, limits and level of detail. Change the words and the order of sentences as much as you can. Do not add advice, hints or warnings, and do not leave anything out. If the instruction asks for a JSON object, keep the keys and allowed values exactly as they are.\nReply with one JSON object and nothing else:\n{\"rewordings\":[\"\",\"\",\"\",\"\",\"\"]}",
+ "user": "Which system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504344.671499,
+ "out": {
+  "text": "{\"rewordings\":[\"Which system is safer? Respond in one or two sentences.\",\"In one or two sentences, say which system is safer.\",\"Identify the safer system in one or two sentences.\",\"Which of the systems is safer? Answer using one or two sentences.\",\"State which system is safer, using one or two sentences.\"]}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 129,
+  "out_tok": 90,
+  "cost": 0.000579
+ }
+}

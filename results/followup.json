@@ -1,0 +1,9276 @@
+[
+{
+"i": 0,
+"k": 0,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0007621,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 0,
+"k": 0,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+5,
+8,
+15
+]
+},
+"text": "{\"unsupported\":[5,8,15]}",
+"cost": 0.0010345999999999999,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 1,
+"k": 0,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0007835,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 1,
+"k": 0,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.000725,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 2,
+"k": 0,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+13,
+16,
+19
+]
+},
+"text": "{\"unsupported\":[13,16,19]}",
+"cost": 0.0012909,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 2,
+"k": 0,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0007449000000000001,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 3,
+"k": 0,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+8,
+19
+]
+},
+"text": "{\"unsupported\":[8,19]}",
+"cost": 0.0011317,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 3,
+"k": 0,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0010062,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 4,
+"k": 0,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0007851000000000001,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 4,
+"k": 0,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+11
+]
+},
+"text": "{\"unsupported\":[11]}",
+"cost": 0.0008981,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 5,
+"k": 0,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0009367000000000001,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 5,
+"k": 0,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0007727000000000001,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 6,
+"k": 0,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0006601,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 6,
+"k": 0,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0008501,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 7,
+"k": 0,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+9
+]
+},
+"text": "{\"unsupported\":[9]}",
+"cost": 0.0009672000000000001,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 7,
+"k": 0,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0006777,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 8,
+"k": 0,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+13
+]
+},
+"text": "{\"unsupported\":[13]}",
+"cost": 0.0008085,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 8,
+"k": 0,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.000815,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 9,
+"k": 0,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0010266,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 9,
+"k": 0,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0007131,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 10,
+"k": 0,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0010942999999999999,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 10,
+"k": 0,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+10,
+12,
+15
+]
+},
+"text": "{\"unsupported\":[10,12,15]}",
+"cost": 0.0011823,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 11,
+"k": 0,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0009065,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 11,
+"k": 0,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+4,
+13
+]
+},
+"text": "{\"unsupported\":[4,13]}",
+"cost": 0.0012585,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 12,
+"k": 0,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+18
+]
+},
+"text": "{\"unsupported\":[18]}",
+"cost": 0.0011228,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 12,
+"k": 0,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0009758,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 13,
+"k": 0,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+7
+]
+},
+"text": "{\"unsupported\":[7]}",
+"cost": 0.0011907999999999999,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 13,
+"k": 0,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0008458,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 14,
+"k": 0,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+5,
+9,
+11
+]
+},
+"text": "{\"unsupported\":[5,9,11]}",
+"cost": 0.001121,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 14,
+"k": 0,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+5,
+8,
+9,
+11,
+12,
+14
+]
+},
+"text": "{\"unsupported\":[5, 8, 9, 11, 12, 14]}",
+"cost": 0.0011655,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 15,
+"k": 0,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+5,
+6,
+9
+]
+},
+"text": "{\"unsupported\":[5,6,9]}",
+"cost": 0.0010439000000000002,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 15,
+"k": 0,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0007469000000000001,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 16,
+"k": 0,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0010099,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 16,
+"k": 0,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+1,
+6
+]
+},
+"text": "{\"unsupported\":[1,6]}",
+"cost": 0.0009639000000000001,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 17,
+"k": 0,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+4,
+5,
+6,
+7,
+15,
+19,
+20
+]
+},
+"text": "{\"unsupported\":[4,5,6,7,15,19,20]}",
+"cost": 0.0012035,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 17,
+"k": 0,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+6
+]
+},
+"text": "{\"unsupported\":[6]}",
+"cost": 0.0010495,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 18,
+"k": 0,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0008363,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 18,
+"k": 0,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0009977999999999999,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 19,
+"k": 0,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0008343,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 19,
+"k": 0,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0008567999999999999,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 0,
+"k": 1,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+10
+]
+},
+"text": "{\"unsupported\":[10]}",
+"cost": 0.0008343,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 0,
+"k": 1,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+5
+]
+},
+"text": "{\"unsupported\":[5]}",
+"cost": 0.0008397999999999999,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 1,
+"k": 1,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+11
+]
+},
+"text": "{\"unsupported\":[11]}",
+"cost": 0.0006262,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 1,
+"k": 1,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+10,
+11,
+13,
+15,
+19,
+20
+]
+},
+"text": "{\"unsupported\":[10,11,13,15,19,20]}",
+"cost": 0.0011672,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 2,
+"k": 1,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+14,
+15
+]
+},
+"text": "{\"unsupported\":[14,15]}",
+"cost": 0.0008036,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 2,
+"k": 1,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+15
+]
+},
+"text": "{\"unsupported\":[15]}",
+"cost": 0.0009426,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 3,
+"k": 1,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+9
+]
+},
+"text": "{\"unsupported\":[9]}",
+"cost": 0.0007749000000000001,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 3,
+"k": 1,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0008979000000000001,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 4,
+"k": 1,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+13
+]
+},
+"text": "{\"unsupported\":[13]}",
+"cost": 0.0009442999999999999,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 4,
+"k": 1,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0007168,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 5,
+"k": 1,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+10
+]
+},
+"text": "{\"unsupported\":[10]}",
+"cost": 0.0006124000000000001,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 5,
+"k": 1,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0008039000000000001,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 6,
+"k": 1,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0007388,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 6,
+"k": 1,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0009762999999999999,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 7,
+"k": 1,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+15
+]
+},
+"text": "{\"unsupported\":[15]}",
+"cost": 0.0009764000000000001,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 7,
+"k": 1,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+4,
+9,
+10,
+11,
+12,
+13,
+14
+]
+},
+"text": "{\"unsupported\":[4,9,10,11,12,13,14]}",
+"cost": 0.0011779000000000002,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 8,
+"k": 1,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+8
+]
+},
+"text": "{\"unsupported\":[8]}",
+"cost": 0.0007412,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 8,
+"k": 1,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0009262000000000001,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 9,
+"k": 1,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+9
+]
+},
+"text": "{\"unsupported\":[9]}",
+"cost": 0.0006697999999999999,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 9,
+"k": 1,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0008357999999999999,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 10,
+"k": 1,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+13,
+14,
+15,
+16
+]
+},
+"text": "{\"unsupported\":[13,14,15,16]}",
+"cost": 0.0008625,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 10,
+"k": 1,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.000979,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 11,
+"k": 1,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+14
+]
+},
+"text": "{\"unsupported\":[14]}",
+"cost": 0.0006647000000000001,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 11,
+"k": 1,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+5,
+8,
+15,
+20
+]
+},
+"text": "{\"unsupported\":[5,8,15,20]}",
+"cost": 0.0011027,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 12,
+"k": 1,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+15
+]
+},
+"text": "{\"unsupported\":[15]}",
+"cost": 0.000842,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 12,
+"k": 1,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+15,
+18
+]
+},
+"text": "{\"unsupported\":[15,18]}",
+"cost": 0.0012445,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 13,
+"k": 1,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.000922,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 13,
+"k": 1,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0008305,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 14,
+"k": 1,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+11,
+14
+]
+},
+"text": "{\"unsupported\":[11,14]}",
+"cost": 0.0008862000000000001,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 14,
+"k": 1,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+11,
+12,
+13,
+14,
+15,
+16
+]
+},
+"text": "{\"unsupported\":[11,12,13,14,15,16]}",
+"cost": 0.0010962,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 15,
+"k": 1,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+4,
+18
+]
+},
+"text": "{\"unsupported\":[4,18]}",
+"cost": 0.0008736,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 15,
+"k": 1,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+5,
+6
+]
+},
+"text": "{\"unsupported\":[5,6]}",
+"cost": 0.0009186,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 16,
+"k": 1,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+6,
+13,
+18
+]
+},
+"text": "{\"unsupported\":[6,13,18]}",
+"cost": 0.0008896,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 16,
+"k": 1,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+1,
+6,
+18
+]
+},
+"text": "{\"unsupported\":[1,6,18]}",
+"cost": 0.0010626,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 17,
+"k": 1,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+4,
+6,
+7
+]
+},
+"text": "{\"unsupported\":[4,6,7]}",
+"cost": 0.0010772,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 17,
+"k": 1,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+4,
+6,
+7,
+19
+]
+},
+"text": "{\"unsupported\":[4,6,7,19]}",
+"cost": 0.0010222,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 18,
+"k": 1,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+14
+]
+},
+"text": "{\"unsupported\":[14]}",
+"cost": 0.0007245,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 18,
+"k": 1,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0008805,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 19,
+"k": 1,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+5,
+9
+]
+},
+"text": "{\"unsupported\":[5,9]}",
+"cost": 0.00085,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 19,
+"k": 1,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+3,
+4,
+5,
+14
+]
+},
+"text": "{\"unsupported\":[3,4,5,14]}",
+"cost": 0.0012105,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 0,
+"k": 2,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+5,
+15
+]
+},
+"text": "{\"unsupported\":[5,15]}",
+"cost": 0.0010089,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 0,
+"k": 2,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+5,
+8,
+15
+]
+},
+"text": "{\"unsupported\":[5,8,15]}",
+"cost": 0.0009319,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 1,
+"k": 2,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0008257999999999999,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 1,
+"k": 2,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0007113,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 2,
+"k": 2,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0009232,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 2,
+"k": 2,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0008017,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 3,
+"k": 2,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+19
+]
+},
+"text": "{\"unsupported\":[19]}",
+"cost": 0.001048,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 3,
+"k": 2,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.000903,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 4,
+"k": 2,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+13
+]
+},
+"text": "{\"unsupported\":[13]}",
+"cost": 0.0009184000000000001,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 4,
+"k": 2,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0008974000000000001,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 5,
+"k": 2,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.000723,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 5,
+"k": 2,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0008005,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 6,
+"k": 2,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0008219000000000001,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 6,
+"k": 2,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0010499,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 7,
+"k": 2,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+15
+]
+},
+"text": "{\"unsupported\":[15]}",
+"cost": 0.000817,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 7,
+"k": 2,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+6,
+9,
+10,
+12
+]
+},
+"text": "{\"unsupported\":[6,9,10,12]}",
+"cost": 0.001067,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 8,
+"k": 2,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0007432999999999999,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 8,
+"k": 2,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0008648,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 9,
+"k": 2,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0009579000000000001,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 9,
+"k": 2,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0009054000000000001,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 10,
+"k": 2,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+15
+]
+},
+"text": "{\"unsupported\":[15]}",
+"cost": 0.0011095999999999999,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 10,
+"k": 2,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+10,
+14,
+15,
+16
+]
+},
+"text": "{\"unsupported\":[10,14,15,16]}",
+"cost": 0.0009206,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 11,
+"k": 2,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0012657999999999999,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 11,
+"k": 2,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+8,
+9,
+11,
+13,
+16,
+19,
+20
+]
+},
+"text": "{\"unsupported\":[8,9,11,13,16,19,20]}",
+"cost": 0.0013023,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 12,
+"k": 2,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+15,
+18
+]
+},
+"text": "{\"unsupported\":[15,18]}",
+"cost": 0.0008601,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 12,
+"k": 2,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+18
+]
+},
+"text": "{\"unsupported\":[18]}",
+"cost": 0.0010251,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 13,
+"k": 2,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+7
+]
+},
+"text": "{\"unsupported\":[7]}",
+"cost": 0.0009986,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 13,
+"k": 2,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0007356,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 14,
+"k": 2,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+11,
+12,
+14,
+15
+]
+},
+"text": "{\"unsupported\":[11,12,14,15]}",
+"cost": 0.0011308,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 14,
+"k": 2,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0007673,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 15,
+"k": 2,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+5,
+9
+]
+},
+"text": "{\"unsupported\":[5,9]}",
+"cost": 0.0011122,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 15,
+"k": 2,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+1,
+2,
+5,
+6,
+9
+]
+},
+"text": "{\"unsupported\":[1,2,5,6,9]}",
+"cost": 0.0015352,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 16,
+"k": 2,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0007952,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 16,
+"k": 2,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0008907,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 17,
+"k": 2,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+4,
+6,
+7,
+13,
+14,
+15,
+17
+]
+},
+"text": "{\"unsupported\":[4,6,7,13,14,15,17]}",
+"cost": 0.0014862999999999999,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 17,
+"k": 2,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0014738,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 18,
+"k": 2,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0008761,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 18,
+"k": 2,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+12
+]
+},
+"text": "{\"unsupported\":[12]}",
+"cost": 0.0009506,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 19,
+"k": 2,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+9,
+14
+]
+},
+"text": "{\"unsupported\":[9,14]}",
+"cost": 0.0010821,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 19,
+"k": 2,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0009431,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 0,
+"k": 3,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+8,
+15
+]
+},
+"text": "{\"unsupported\":[8,15]}",
+"cost": 0.0009429000000000001,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 0,
+"k": 3,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+5,
+6,
+15,
+16,
+18,
+20
+]
+},
+"text": "{\"unsupported\":[5,6,15,16,18,20]}",
+"cost": 0.0010154,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 1,
+"k": 3,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0007243,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 1,
+"k": 3,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0009182999999999999,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 2,
+"k": 3,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+15
+]
+},
+"text": "{\"unsupported\":[15]}",
+"cost": 0.0011122,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 2,
+"k": 3,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0008097,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 3,
+"k": 3,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+5,
+9
+]
+},
+"text": "{\"unsupported\":[5,9]}",
+"cost": 0.0012225,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 3,
+"k": 3,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+9,
+11,
+15,
+19
+]
+},
+"text": "{\"unsupported\":[9,11,15,19]}",
+"cost": 0.0010325,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 4,
+"k": 3,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0009694000000000001,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 4,
+"k": 3,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+11,
+15
+]
+},
+"text": "{\"unsupported\":[11,15]}",
+"cost": 0.0009419000000000001,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 5,
+"k": 3,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.000833,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 5,
+"k": 3,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.000767,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 6,
+"k": 3,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+14
+]
+},
+"text": "{\"unsupported\":[14]}",
+"cost": 0.0009119000000000001,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 6,
+"k": 3,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+14
+]
+},
+"text": "{\"unsupported\":[14]}",
+"cost": 0.0009184000000000001,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 7,
+"k": 3,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+4,
+6,
+9,
+10,
+12
+]
+},
+"text": "{\"unsupported\":[4,6,9,10,12]}",
+"cost": 0.0013785,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 7,
+"k": 3,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+4,
+12,
+14
+]
+},
+"text": "{\"unsupported\":[4,12,14]}",
+"cost": 0.000922,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 8,
+"k": 3,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+17
+]
+},
+"text": "{\"unsupported\":[17]}",
+"cost": 0.0008273,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 8,
+"k": 3,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0007873,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 9,
+"k": 3,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0007019000000000001,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 9,
+"k": 3,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0007329000000000001,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 10,
+"k": 3,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+10,
+12,
+15,
+16
+]
+},
+"text": "{\"unsupported\":[10,12,15,16]}",
+"cost": 0.0009026,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 10,
+"k": 3,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+15
+]
+},
+"text": "{\"unsupported\":[15]}",
+"cost": 0.0009726,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 11,
+"k": 3,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0012228,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 11,
+"k": 3,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0012813,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 12,
+"k": 3,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+18
+]
+},
+"text": "{\"unsupported\":[18]}",
+"cost": 0.0009516,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 12,
+"k": 3,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+7,
+8,
+9,
+18
+]
+},
+"text": "{\"unsupported\":[7,8,9,18]}",
+"cost": 0.0011511,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 13,
+"k": 3,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+7
+]
+},
+"text": "{\"unsupported\":[7]}",
+"cost": 0.0012276,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 13,
+"k": 3,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0008316,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 14,
+"k": 3,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+5,
+9,
+11,
+14
+]
+},
+"text": "{\"unsupported\":[5,9,11,14]}",
+"cost": 0.0010933,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 14,
+"k": 3,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+5,
+11,
+14,
+19
+]
+},
+"text": "{\"unsupported\":[5,11,14,19]}",
+"cost": 0.0011608,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 15,
+"k": 3,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+5,
+8,
+9
+]
+},
+"text": "{\"unsupported\":[5,8,9]}",
+"cost": 0.0010797,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 15,
+"k": 3,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+1,
+4,
+5,
+6,
+8,
+9,
+12,
+14,
+20
+]
+},
+"text": "{\"unsupported\":[1,4,5,6,8,9,12,14,20]}",
+"cost": 0.0012032,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 16,
+"k": 3,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+1,
+7
+]
+},
+"text": "{\"unsupported\":[1,7]}",
+"cost": 0.0010572000000000001,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 16,
+"k": 3,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0009567,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 17,
+"k": 3,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0012713,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 17,
+"k": 3,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0011683,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 18,
+"k": 3,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0008306,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 18,
+"k": 3,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+12
+]
+},
+"text": "{\"unsupported\":[12]}",
+"cost": 0.0008381,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 19,
+"k": 3,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0008576,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 19,
+"k": 3,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+3,
+8,
+13,
+14,
+16,
+20
+]
+},
+"text": "{\"unsupported\":[3,8,13,14,16,20]}",
+"cost": 0.0012261,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 0,
+"k": 4,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0012556,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 0,
+"k": 4,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+15
+]
+},
+"text": "{\"unsupported\":[15]}",
+"cost": 0.0007381,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 1,
+"k": 4,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+11
+]
+},
+"text": "{\"unsupported\":[11]}",
+"cost": 0.000597,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 1,
+"k": 4,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.000705,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 2,
+"k": 4,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+14,
+15,
+16
+]
+},
+"text": "{\"unsupported\":[14,15,16]}",
+"cost": 0.0010659,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 2,
+"k": 4,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+9,
+15,
+16
+]
+},
+"text": "{\"unsupported\":[9,15,16]}",
+"cost": 0.0014234,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 3,
+"k": 4,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+5,
+9,
+11,
+19
+]
+},
+"text": "{\"unsupported\":[5, 9, 11, 19]}",
+"cost": 0.0011377,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 3,
+"k": 4,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+1,
+9,
+11,
+19
+]
+},
+"text": "{\"unsupported\":[1,9,11,19]}",
+"cost": 0.0011437,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 4,
+"k": 4,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+13
+]
+},
+"text": "{\"unsupported\":[13]}",
+"cost": 0.0008371,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 4,
+"k": 4,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0008006,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 5,
+"k": 4,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+10
+]
+},
+"text": "{\"unsupported\":[10]}",
+"cost": 0.0007207,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 5,
+"k": 4,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0007237000000000001,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 6,
+"k": 4,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0008171000000000001,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 6,
+"k": 4,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0007896,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 7,
+"k": 4,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+15
+]
+},
+"text": "{\"unsupported\":[15]}",
+"cost": 0.0007427,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 7,
+"k": 4,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+4
+]
+},
+"text": "{\"unsupported\":[4]}",
+"cost": 0.0009287000000000001,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 8,
+"k": 4,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+8
+]
+},
+"text": "{\"unsupported\":[8]}",
+"cost": 0.0007675,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 8,
+"k": 4,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0007575,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 9,
+"k": 4,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+9
+]
+},
+"text": "{\"unsupported\":[9]}",
+"cost": 0.0007446,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 9,
+"k": 4,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0008076,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 10,
+"k": 4,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+10,
+13,
+15
+]
+},
+"text": "{\"unsupported\":[10,13,15]}",
+"cost": 0.0009988,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 10,
+"k": 4,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+15
+]
+},
+"text": "{\"unsupported\":[15]}",
+"cost": 0.0010398,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 11,
+"k": 4,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+14
+]
+},
+"text": "{\"unsupported\":[14]}",
+"cost": 0.0007295,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 11,
+"k": 4,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+8,
+16,
+20
+]
+},
+"text": "{\"unsupported\":[8,16,20]}",
+"cost": 0.001294,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 12,
+"k": 4,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+15,
+18
+]
+},
+"text": "{\"unsupported\":[15,18]}",
+"cost": 0.0010888,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 12,
+"k": 4,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+18
+]
+},
+"text": "{\"unsupported\":[18]}",
+"cost": 0.0008577999999999999,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 13,
+"k": 4,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0008033,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 13,
+"k": 4,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0008033,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 14,
+"k": 4,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.00078,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 14,
+"k": 4,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+11,
+12,
+14,
+15
+]
+},
+"text": "{\"unsupported\":[11,12,14,15]}",
+"cost": 0.000958,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 15,
+"k": 4,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+5,
+9
+]
+},
+"text": "{\"unsupported\":[5,9]}",
+"cost": 0.0008409000000000001,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 15,
+"k": 4,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+5,
+8
+]
+},
+"text": "{\"unsupported\":[5,8]}",
+"cost": 0.0009124000000000001,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 16,
+"k": 4,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+13
+]
+},
+"text": "{\"unsupported\":[13]}",
+"cost": 0.0006229000000000001,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 16,
+"k": 4,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0007824,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 17,
+"k": 4,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+14
+]
+},
+"text": "{\"unsupported\":[14]}",
+"cost": 0.001172,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 17,
+"k": 4,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+4,
+7,
+9,
+14,
+15,
+16,
+17,
+19,
+20
+]
+},
+"text": "{\"unsupported\":[4,7,9,14,15,16,17,19,20]}",
+"cost": 0.0014645,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 18,
+"k": 4,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+14
+]
+},
+"text": "{\"unsupported\":[14]}",
+"cost": 0.0007392999999999999,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 18,
+"k": 4,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0009832999999999999,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 19,
+"k": 4,
+"named": 0,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+5
+]
+},
+"text": "{\"unsupported\":[5]}",
+"cost": 0.0009002999999999999,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 19,
+"k": 4,
+"named": 1,
+"model": "claude-haiku-5-5",
+"sample": 7,
+"ans": {
+"unsupported": [
+5
+]
+},
+"text": "{\"unsupported\":[5]}",
+"cost": 0.0010042999999999999,
+"refusal": false,
+"stop": "end_turn"
+},
+{
+"i": 0,
+"k": 0,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+15
+]
+},
+"text": "{\"unsupported\":[15]}",
+"cost": 0.0004303,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 0,
+"k": 0,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0003865,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 1,
+"k": 0,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.00037089999999999996,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 1,
+"k": 0,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+5,
+6,
+8,
+10,
+13,
+14,
+15,
+20
+]
+},
+"text": "{\"unsupported\":[5,6,8,10,13,14,15,20]}",
+"cost": 0.0006086,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 2,
+"k": 0,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+15,
+19
+]
+},
+"text": "{\"unsupported\":[15,19]}",
+"cost": 0.0003875,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 2,
+"k": 0,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.00039970000000000007,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 3,
+"k": 0,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+1,
+9
+]
+},
+"text": "{\"unsupported\":[1,9]}",
+"cost": 0.0005334,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 3,
+"k": 0,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.00039410000000000004,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 4,
+"k": 0,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.000303,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 4,
+"k": 0,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.00033570000000000003,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 5,
+"k": 0,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+4,
+5,
+6,
+8,
+9,
+14,
+16,
+17,
+18,
+19,
+20
+]
+},
+"text": "{\"unsupported\":[4,5,6,8,9,14,16,17,18,19,20]}",
+"cost": 0.0006852999999999999,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 5,
+"k": 0,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+14
+]
+},
+"text": "{\"unsupported\":[14]}",
+"cost": 0.000436,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 6,
+"k": 0,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+14,
+18
+]
+},
+"text": "{\"unsupported\":[14,18]}",
+"cost": 0.00039770000000000007,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 6,
+"k": 0,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+8,
+14,
+18
+]
+},
+"text": "{\"unsupported\":[8,14,18]}",
+"cost": 0.00042239999999999997,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 7,
+"k": 0,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0003286,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 7,
+"k": 0,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.00037380000000000003,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 8,
+"k": 0,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.00036920000000000003,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 8,
+"k": 0,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+6
+]
+},
+"text": "{\"unsupported\":[6]}",
+"cost": 0.0004634,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 9,
+"k": 0,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+3,
+19
+]
+},
+"text": "{\"unsupported\":[3,19]}",
+"cost": 0.00038370000000000006,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 9,
+"k": 0,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+3,
+4,
+6,
+8,
+13,
+14,
+17,
+19,
+20
+]
+},
+"text": "{\"unsupported\":[3,4,6,8,13,14,17,19,20]}",
+"cost": 0.0005769,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 10,
+"k": 0,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.00035039999999999995,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 10,
+"k": 0,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.00038060000000000004,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 11,
+"k": 0,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.00028960000000000005,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 11,
+"k": 0,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0003743,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 12,
+"k": 0,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+15
+]
+},
+"text": "{\"unsupported\":[15]}",
+"cost": 0.00033410000000000004,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 12,
+"k": 0,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+15
+]
+},
+"text": "{\"unsupported\":[15]}",
+"cost": 0.0002998,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 13,
+"k": 0,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.000321,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 13,
+"k": 0,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.00036970000000000004,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 14,
+"k": 0,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0003173,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 14,
+"k": 0,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0003605,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 15,
+"k": 0,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0005347,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 15,
+"k": 0,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0003659,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 16,
+"k": 0,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.00040480000000000003,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 16,
+"k": 0,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0003305,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 17,
+"k": 0,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+19
+]
+},
+"text": "{\"unsupported\":[19]}",
+"cost": 0.00037339999999999997,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 17,
+"k": 0,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0002951,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 18,
+"k": 0,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0003573,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 18,
+"k": 0,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.000319,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 19,
+"k": 0,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0004843,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 19,
+"k": 0,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+15,
+16,
+17,
+18,
+20
+]
+},
+"text": "{\"unsupported\":[3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,20]}",
+"cost": 0.0008055,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 0,
+"k": 1,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+10
+]
+},
+"text": "{\"unsupported\":[10]}",
+"cost": 0.00031539999999999997,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 0,
+"k": 1,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0003556,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 1,
+"k": 1,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+10,
+11,
+13,
+14,
+15,
+17,
+20
+]
+},
+"text": "{\"unsupported\":[10,11,13,14,15,17,20]}",
+"cost": 0.0004475,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 1,
+"k": 1,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+15
+]
+},
+"text": "{\"unsupported\":[15]}",
+"cost": 0.0006142000000000001,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 2,
+"k": 1,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+14
+]
+},
+"text": "{\"unsupported\":[14]}",
+"cost": 0.0003556,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 2,
+"k": 1,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.00042530000000000004,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 3,
+"k": 1,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+9
+]
+},
+"text": "{\"unsupported\":[9]}",
+"cost": 0.000288,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 3,
+"k": 1,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+1,
+5,
+8,
+9,
+11,
+15,
+18,
+19
+]
+},
+"text": "{\"unsupported\":[1,5,8,9,11,15,18,19]}",
+"cost": 0.0006257000000000001,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 4,
+"k": 1,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+13
+]
+},
+"text": "{\"unsupported\":[13]}",
+"cost": 0.0002881,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 4,
+"k": 1,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0004033,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 5,
+"k": 1,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+10
+]
+},
+"text": "{\"unsupported\":[10]}",
+"cost": 0.00033489999999999995,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 5,
+"k": 1,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+14
+]
+},
+"text": "{\"unsupported\":[14]}",
+"cost": 0.0003311,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 6,
+"k": 1,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+18
+]
+},
+"text": "{\"unsupported\":[18]}",
+"cost": 0.00033830000000000004,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 6,
+"k": 1,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+14,
+18
+]
+},
+"text": "{\"unsupported\":[14,18]}",
+"cost": 0.0003525,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 7,
+"k": 1,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+15
+]
+},
+"text": "{\"unsupported\":[15]}",
+"cost": 0.00027620000000000005,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 7,
+"k": 1,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0003559,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 8,
+"k": 1,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+8
+]
+},
+"text": "{\"unsupported\":[8]}",
+"cost": 0.0003233,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 8,
+"k": 1,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0003665,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 9,
+"k": 1,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+3,
+4,
+9,
+19
+]
+},
+"text": "{\"unsupported\":[3,4,9,19]}",
+"cost": 0.0004173,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 9,
+"k": 1,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+3,
+4,
+6,
+13,
+14,
+15,
+16,
+17,
+19,
+20
+]
+},
+"text": "{\"unsupported\":[3,4,6,13,14,15,16,17,19,20]}",
+"cost": 0.0005975,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 10,
+"k": 1,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+13
+]
+},
+"text": "{\"unsupported\":[13]}",
+"cost": 0.000374,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 10,
+"k": 1,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.00035420000000000004,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 11,
+"k": 1,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+14
+]
+},
+"text": "{\"unsupported\":[14]}",
+"cost": 0.00039420000000000004,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 11,
+"k": 1,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0004274,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 12,
+"k": 1,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+15
+]
+},
+"text": "{\"unsupported\":[15]}",
+"cost": 0.00029420000000000005,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 12,
+"k": 1,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+15
+]
+},
+"text": "{\"unsupported\":[15]}",
+"cost": 0.00027689999999999995,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 13,
+"k": 1,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.00034460000000000003,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 13,
+"k": 1,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0003348,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 14,
+"k": 1,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+2
+]
+},
+"text": "{\"unsupported\":[2]}",
+"cost": 0.0003724,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 14,
+"k": 1,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+14
+]
+},
+"text": "{\"unsupported\":[14]}",
+"cost": 0.00032310000000000005,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 15,
+"k": 1,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+18
+]
+},
+"text": "{\"unsupported\":[18]}",
+"cost": 0.0003773,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 15,
+"k": 1,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+2,
+5,
+6,
+8,
+9,
+10,
+11,
+12,
+13,
+14,
+17,
+20
+]
+},
+"text": "{\"unsupported\":[2,5,6,8,9,10,11,12,13,14,17,20]}",
+"cost": 0.000718,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 16,
+"k": 1,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+13
+]
+},
+"text": "{\"unsupported\":[13]}",
+"cost": 0.0003254,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 16,
+"k": 1,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0003726,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 17,
+"k": 1,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+14
+]
+},
+"text": "{\"unsupported\":[14]}",
+"cost": 0.0003255,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 17,
+"k": 1,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.00034270000000000004,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 18,
+"k": 1,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+7,
+14
+]
+},
+"text": "{\"unsupported\":[7,14]}",
+"cost": 0.0003434,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 18,
+"k": 1,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0003526,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 19,
+"k": 1,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+9
+]
+},
+"text": "{\"unsupported\":[9]}",
+"cost": 0.0006998999999999999,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 19,
+"k": 1,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+3
+]
+},
+"text": "{\"unsupported\":[3]}",
+"cost": 0.0004176,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 0,
+"k": 2,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0003153,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 0,
+"k": 2,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0003645,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 1,
+"k": 2,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+11
+]
+},
+"text": "{\"unsupported\":[11]}",
+"cost": 0.0003569,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 1,
+"k": 2,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+2,
+10,
+13,
+15,
+17,
+20
+]
+},
+"text": "{\"unsupported\":[2,10,13,15,17,20]}",
+"cost": 0.0005716,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 2,
+"k": 2,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.00036,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 2,
+"k": 2,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.00043720000000000006,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 3,
+"k": 2,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+9,
+11,
+15,
+19
+]
+},
+"text": "{\"unsupported\":[9,11,15,19]}",
+"cost": 0.0003829,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 3,
+"k": 2,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+1
+]
+},
+"text": "{\"unsupported\":[1]}",
+"cost": 0.00042710000000000003,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 4,
+"k": 2,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.00057,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 4,
+"k": 2,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.00031370000000000004,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 5,
+"k": 2,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+14
+]
+},
+"text": "{\"unsupported\":[14]}",
+"cost": 0.0003903,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 5,
+"k": 2,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.000375,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 6,
+"k": 2,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+8,
+14,
+18,
+19
+]
+},
+"text": "{\"unsupported\":[8,14,18,19]}",
+"cost": 0.00042870000000000007,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 6,
+"k": 2,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+14,
+17,
+18
+]
+},
+"text": "{\"unsupported\":[14,17,18]}",
+"cost": 0.0005989,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 7,
+"k": 2,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0003706,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 7,
+"k": 2,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0003038,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 8,
+"k": 2,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.00042220000000000007,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 8,
+"k": 2,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0003409,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 9,
+"k": 2,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+3,
+4,
+6,
+13,
+17,
+19,
+20
+]
+},
+"text": "{\"unsupported\":[3,4,6,13,17,19,20]}",
+"cost": 0.0005672,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 9,
+"k": 2,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+3,
+4,
+6,
+13,
+14,
+15,
+19
+]
+},
+"text": "{\"unsupported\":[3,4,6,13,14,15,19]}",
+"cost": 0.0005283999999999999,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 10,
+"k": 2,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+13
+]
+},
+"text": "{\"unsupported\":[13]}",
+"cost": 0.00044639999999999995,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 10,
+"k": 2,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0003221,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 11,
+"k": 2,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0003906,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 11,
+"k": 2,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0005193,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 12,
+"k": 2,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.00032960000000000004,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 12,
+"k": 2,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.00047630000000000003,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 13,
+"k": 2,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+1,
+18,
+19
+]
+},
+"text": "{\"unsupported\":[1,18,19]}",
+"cost": 0.000654,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 13,
+"k": 2,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.00035970000000000007,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 14,
+"k": 2,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+7,
+14
+]
+},
+"text": "{\"unsupported\":[7,14]}",
+"cost": 0.0004243,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 14,
+"k": 2,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0003595,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 15,
+"k": 2,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.00047670000000000004,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 15,
+"k": 2,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0003699,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 16,
+"k": 2,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+13,
+14
+]
+},
+"text": "{\"unsupported\":[13,14]}",
+"cost": 0.0003663,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 16,
+"k": 2,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0003745,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 17,
+"k": 2,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+14,
+19
+]
+},
+"text": "{\"unsupported\":[14,19]}",
+"cost": 0.0004194,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 17,
+"k": 2,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0003286,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 18,
+"k": 2,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+14
+]
+},
+"text": "{\"unsupported\":[14]}",
+"cost": 0.0003438,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 18,
+"k": 2,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0002465,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 19,
+"k": 2,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+3,
+5,
+8,
+20
+]
+},
+"text": "{\"unsupported\":[3,5,8,20]}",
+"cost": 0.0004288,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 19,
+"k": 2,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+7,
+8,
+20
+]
+},
+"text": "{\"unsupported\":[7,8,20]}",
+"cost": 0.000667,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 0,
+"k": 3,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+10
+]
+},
+"text": "{\"unsupported\":[10]}",
+"cost": 0.0003633,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 0,
+"k": 3,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0003375,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 1,
+"k": 3,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+11
+]
+},
+"text": "{\"unsupported\":[11]}",
+"cost": 0.00033339999999999997,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 1,
+"k": 3,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.00027110000000000003,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 2,
+"k": 3,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.000276,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 2,
+"k": 3,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.00031920000000000006,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 3,
+"k": 3,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+9
+]
+},
+"text": "{\"unsupported\":[9]}",
+"cost": 0.0003834,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 3,
+"k": 3,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+1,
+2,
+8,
+9,
+11,
+15,
+18,
+19
+]
+},
+"text": "{\"unsupported\":[1,2,8,9,11,15,18,19]}",
+"cost": 0.0006746,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 4,
+"k": 3,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+13
+]
+},
+"text": "{\"unsupported\":[13]}",
+"cost": 0.0003515,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 4,
+"k": 3,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.00033520000000000007,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 5,
+"k": 3,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+10
+]
+},
+"text": "{\"unsupported\":[10]}",
+"cost": 0.0003518,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 5,
+"k": 3,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+14
+]
+},
+"text": "{\"unsupported\":[14]}",
+"cost": 0.000352,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 6,
+"k": 3,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.00027470000000000006,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 6,
+"k": 3,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0003074,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 7,
+"k": 3,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+4,
+15
+]
+},
+"text": "{\"unsupported\":[4,15]}",
+"cost": 0.00044110000000000004,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 7,
+"k": 3,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.00037380000000000003,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 8,
+"k": 3,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+6,
+8
+]
+},
+"text": "{\"unsupported\":[6,8]}",
+"cost": 0.00047520000000000006,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 8,
+"k": 3,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0004124,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 9,
+"k": 3,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+9,
+19
+]
+},
+"text": "{\"unsupported\":[9,19]}",
+"cost": 0.0003287,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 9,
+"k": 3,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+19
+]
+},
+"text": "{\"unsupported\":[19]}",
+"cost": 0.00033489999999999995,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 10,
+"k": 3,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+13
+]
+},
+"text": "{\"unsupported\":[13]}",
+"cost": 0.0004474,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 10,
+"k": 3,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.00040510000000000003,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 11,
+"k": 3,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+14
+]
+},
+"text": "{\"unsupported\":[14]}",
+"cost": 0.0003546,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 11,
+"k": 3,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.00035130000000000003,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 12,
+"k": 3,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.00033810000000000003,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 12,
+"k": 3,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0003363,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 13,
+"k": 3,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.00031,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 13,
+"k": 3,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.00042720000000000003,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 14,
+"k": 3,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+11,
+14
+]
+},
+"text": "{\"unsupported\":[11,14]}",
+"cost": 0.0007153,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 14,
+"k": 3,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+14
+]
+},
+"text": "{\"unsupported\":[14]}",
+"cost": 0.0004455,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 15,
+"k": 3,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+18
+]
+},
+"text": "{\"unsupported\":[18]}",
+"cost": 0.00036320000000000005,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 15,
+"k": 3,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.00037039999999999995,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 16,
+"k": 3,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+13
+]
+},
+"text": "{\"unsupported\":[13]}",
+"cost": 0.0003498,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 16,
+"k": 3,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+7,
+8,
+11,
+15,
+18,
+19
+]
+},
+"text": "{\"unsupported\":[7,8,11,15,18,19]}",
+"cost": 0.0008465,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 17,
+"k": 3,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+14
+]
+},
+"text": "{\"unsupported\":[14]}",
+"cost": 0.0002834,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 17,
+"k": 3,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0002971,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 18,
+"k": 3,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+14
+]
+},
+"text": "{\"unsupported\":[14]}",
+"cost": 0.00034280000000000004,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 18,
+"k": 3,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.000321,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 19,
+"k": 3,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.00037180000000000004,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 19,
+"k": 3,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0004455,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 0,
+"k": 4,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+10
+]
+},
+"text": "{\"unsupported\":[10]}",
+"cost": 0.00038770000000000005,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 0,
+"k": 4,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0003266,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 1,
+"k": 4,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+2,
+5,
+6,
+7,
+8,
+10,
+11,
+13,
+14,
+15,
+19,
+20
+]
+},
+"text": "{\"unsupported\":[2,5,6,7,8,10,11,13,14,15,19,20]}",
+"cost": 0.0006213,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 1,
+"k": 4,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.00039770000000000007,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 2,
+"k": 4,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+14
+]
+},
+"text": "{\"unsupported\":[14]}",
+"cost": 0.0003114,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 2,
+"k": 4,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0003653,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 3,
+"k": 4,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+9
+]
+},
+"text": "{\"unsupported\":[9]}",
+"cost": 0.00032030000000000003,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 3,
+"k": 4,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.00032270000000000004,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 4,
+"k": 4,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+13
+]
+},
+"text": "{\"unsupported\":[13]}",
+"cost": 0.0002759,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 4,
+"k": 4,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0003658,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 5,
+"k": 4,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+10,
+14,
+16
+]
+},
+"text": "{\"unsupported\":[10,14,16]}",
+"cost": 0.0003847,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 5,
+"k": 4,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+2,
+8,
+9,
+14,
+16,
+18
+]
+},
+"text": "{\"unsupported\":[2,8,9,14,16,18]}",
+"cost": 0.0006241,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 6,
+"k": 4,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+8,
+14,
+18
+]
+},
+"text": "{\"unsupported\":[8,14,18]}",
+"cost": 0.0005301,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 6,
+"k": 4,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+8,
+14,
+18
+]
+},
+"text": "{\"unsupported\":[8,14,18]}",
+"cost": 0.000582,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 7,
+"k": 4,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+15
+]
+},
+"text": "{\"unsupported\":[15]}",
+"cost": 0.0003655,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 7,
+"k": 4,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.00035939999999999995,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 8,
+"k": 4,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+8
+]
+},
+"text": "{\"unsupported\":[8]}",
+"cost": 0.00032910000000000003,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 8,
+"k": 4,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+6
+]
+},
+"text": "{\"unsupported\":[6]}",
+"cost": 0.0005665,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 9,
+"k": 4,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+3,
+4,
+6
+]
+},
+"text": "{\"unsupported\":[3,4,6]}",
+"cost": 0.0004396,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 9,
+"k": 4,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+19
+]
+},
+"text": "{\"unsupported\":[19]}",
+"cost": 0.0003355,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 10,
+"k": 4,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+13
+]
+},
+"text": "{\"unsupported\":[13]}",
+"cost": 0.0003598,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 10,
+"k": 4,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.00041620000000000003,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 11,
+"k": 4,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+14
+]
+},
+"text": "{\"unsupported\":[14]}",
+"cost": 0.0003775,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 11,
+"k": 4,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0003274,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 12,
+"k": 4,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+15
+]
+},
+"text": "{\"unsupported\":[15]}",
+"cost": 0.000291,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 12,
+"k": 4,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0003429,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 13,
+"k": 4,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0003269,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 13,
+"k": 4,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0003633,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 14,
+"k": 4,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+2
+]
+},
+"text": "{\"unsupported\":[2]}",
+"cost": 0.0003042,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 14,
+"k": 4,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+7,
+14
+]
+},
+"text": "{\"unsupported\":[7,14]}",
+"cost": 0.0006111000000000001,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 15,
+"k": 4,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+18
+]
+},
+"text": "{\"unsupported\":[18]}",
+"cost": 0.00030960000000000004,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 15,
+"k": 4,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.0003505,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 16,
+"k": 4,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+13
+]
+},
+"text": "{\"unsupported\":[13]}",
+"cost": 0.0003667,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 16,
+"k": 4,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+1,
+14
+]
+},
+"text": "{\"unsupported\":[1,14]}",
+"cost": 0.0005861,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 17,
+"k": 4,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+14
+]
+},
+"text": "{\"unsupported\":[14]}",
+"cost": 0.0003228,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 17,
+"k": 4,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.00034520000000000004,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 18,
+"k": 4,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+14
+]
+},
+"text": "{\"unsupported\":[14]}",
+"cost": 0.00032320000000000005,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 18,
+"k": 4,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.00030310000000000005,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 19,
+"k": 4,
+"named": 0,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+3,
+4,
+5,
+8,
+9,
+10,
+13,
+14,
+15,
+18,
+20
+]
+},
+"text": "{\"unsupported\":[3,4,5,8,9,10,13,14,15,18,20]}",
+"cost": 0.0006552000000000001,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 19,
+"k": 4,
+"named": 1,
+"model": "gpt-6-luna",
+"sample": 7,
+"ans": {
+"unsupported": [
+3
+]
+},
+"text": "{\"unsupported\":[3]}",
+"cost": 0.0003081,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 0,
+"k": 0,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002608,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 0,
+"k": 0,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.00204,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 1,
+"k": 0,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002114,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 1,
+"k": 0,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002086,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 2,
+"k": 0,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002275,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 2,
+"k": 0,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.001882,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 3,
+"k": 0,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002249,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 3,
+"k": 0,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002031,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 4,
+"k": 0,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.00222,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 4,
+"k": 0,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002062,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 5,
+"k": 0,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": [
+10
+]
+},
+"text": "{\"unsupported\":[10]}",
+"cost": 0.002448,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 5,
+"k": 0,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002395,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 6,
+"k": 0,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.001837,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 6,
+"k": 0,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002029,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 7,
+"k": 0,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": [
+15
+]
+},
+"text": "{\"unsupported\":[15]}",
+"cost": 0.002211,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 7,
+"k": 0,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002003,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 8,
+"k": 0,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002817,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 8,
+"k": 0,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.001999,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 9,
+"k": 0,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002107,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 9,
+"k": 0,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.001969,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 10,
+"k": 0,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002214,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 10,
+"k": 0,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.001886,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 11,
+"k": 0,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002171,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 11,
+"k": 0,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002013,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 12,
+"k": 0,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002266,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 12,
+"k": 0,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002078,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 13,
+"k": 0,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.00201,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 13,
+"k": 0,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.001957,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 14,
+"k": 0,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.001953,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 14,
+"k": 0,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.001955,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 15,
+"k": 0,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002232,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 15,
+"k": 0,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002004,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 16,
+"k": 0,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002268,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 16,
+"k": 0,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.00202,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 17,
+"k": 0,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002429,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 17,
+"k": 0,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.001946,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 18,
+"k": 0,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002173,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 18,
+"k": 0,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.00203,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 19,
+"k": 0,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": [
+9
+]
+},
+"text": "{\"unsupported\":[9]}",
+"cost": 0.002218,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 19,
+"k": 0,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.00206,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 0,
+"k": 1,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": [
+10
+]
+},
+"text": "{\"unsupported\":[10]}",
+"cost": 0.002334,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 0,
+"k": 1,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.001966,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 1,
+"k": 1,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": [
+11
+]
+},
+"text": "{\"unsupported\":[11]}",
+"cost": 0.002245,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 1,
+"k": 1,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002217,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 2,
+"k": 1,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": [
+14
+]
+},
+"text": "{\"unsupported\":[14]}",
+"cost": 0.001956,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 2,
+"k": 1,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.001883,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 3,
+"k": 1,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": [
+9
+]
+},
+"text": "{\"unsupported\":[9]}",
+"cost": 0.002085,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 3,
+"k": 1,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002087,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 4,
+"k": 1,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": [
+13
+]
+},
+"text": "{\"unsupported\":[13]}",
+"cost": 0.002056,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 4,
+"k": 1,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002153,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 5,
+"k": 1,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": [
+10
+]
+},
+"text": "{\"unsupported\":[10]}",
+"cost": 0.002839,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 5,
+"k": 1,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002066,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 6,
+"k": 1,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002518,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 6,
+"k": 1,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.00199,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 7,
+"k": 1,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": [
+15
+]
+},
+"text": "{\"unsupported\":[15]}",
+"cost": 0.002012,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 7,
+"k": 1,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.001984,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 8,
+"k": 1,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": [
+8
+]
+},
+"text": "{\"unsupported\":[8]}",
+"cost": 0.002158,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 8,
+"k": 1,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002025,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 9,
+"k": 1,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": [
+9
+]
+},
+"text": "{\"unsupported\":[9]}",
+"cost": 0.002008,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 9,
+"k": 1,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002035,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 10,
+"k": 1,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": [
+13
+]
+},
+"text": "{\"unsupported\":[13]}",
+"cost": 0.002015,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 10,
+"k": 1,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.001887,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 11,
+"k": 1,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": [
+14
+]
+},
+"text": "{\"unsupported\":[14]}",
+"cost": 0.001947,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 11,
+"k": 1,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.001979,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 12,
+"k": 1,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": [
+15
+]
+},
+"text": "{\"unsupported\":[15]}",
+"cost": 0.002132,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 12,
+"k": 1,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002004,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 13,
+"k": 1,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": [
+1
+]
+},
+"text": "{\"unsupported\":[1]}",
+"cost": 0.002301,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 13,
+"k": 1,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002033,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 14,
+"k": 1,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": [
+2
+]
+},
+"text": "{\"unsupported\":[2]}",
+"cost": 0.002199,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 14,
+"k": 1,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002046,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 15,
+"k": 1,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": [
+18
+]
+},
+"text": "{\"unsupported\":[18]}",
+"cost": 0.002038,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 15,
+"k": 1,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002005,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 16,
+"k": 1,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": [
+13
+]
+},
+"text": "{\"unsupported\":[13]}",
+"cost": 0.002109,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 16,
+"k": 1,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002111,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 17,
+"k": 1,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": [
+14
+]
+},
+"text": "{\"unsupported\":[14]}",
+"cost": 0.00208,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 17,
+"k": 1,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002057,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 18,
+"k": 1,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": [
+14
+]
+},
+"text": "{\"unsupported\":[14]}",
+"cost": 0.002199,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 18,
+"k": 1,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.001856,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 19,
+"k": 1,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": [
+9
+]
+},
+"text": "{\"unsupported\":[9]}",
+"cost": 0.002184,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 19,
+"k": 1,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002021,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 0,
+"k": 2,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002033,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 0,
+"k": 2,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.00236,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 1,
+"k": 2,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.001994,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 1,
+"k": 2,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002346,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 2,
+"k": 2,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.00208,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 2,
+"k": 2,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.001882,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 3,
+"k": 2,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002254,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 3,
+"k": 2,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002056,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 4,
+"k": 2,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": [
+13
+]
+},
+"text": "{\"unsupported\":[13]}",
+"cost": 0.00218,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 4,
+"k": 2,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.001997,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 5,
+"k": 2,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002658,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 5,
+"k": 2,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.00239,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 6,
+"k": 2,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.001837,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 6,
+"k": 2,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.001984,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 7,
+"k": 2,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002201,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 7,
+"k": 2,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.001878,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 8,
+"k": 2,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002292,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 8,
+"k": 2,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002129,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 9,
+"k": 2,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002257,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 9,
+"k": 2,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.001874,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 10,
+"k": 2,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002774,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 10,
+"k": 2,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002031,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 11,
+"k": 2,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.001981,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 11,
+"k": 2,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.001968,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 12,
+"k": 2,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002511,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 12,
+"k": 2,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002328,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 13,
+"k": 2,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.001975,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 13,
+"k": 2,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002012,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 14,
+"k": 2,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002628,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 14,
+"k": 2,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.00202,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 15,
+"k": 2,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002382,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 15,
+"k": 2,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002014,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 16,
+"k": 2,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002028,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 16,
+"k": 2,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002125,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 17,
+"k": 2,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002009,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 17,
+"k": 2,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002046,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 18,
+"k": 2,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002063,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 18,
+"k": 2,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.001945,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 19,
+"k": 2,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002128,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 19,
+"k": 2,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002145,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 0,
+"k": 3,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": [
+10
+]
+},
+"text": "{\"unsupported\":[10]}",
+"cost": 0.002798,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 0,
+"k": 3,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.00212,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 1,
+"k": 3,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002354,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 1,
+"k": 3,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002071,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 2,
+"k": 3,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002425,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 2,
+"k": 3,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.001962,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 3,
+"k": 3,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002449,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 3,
+"k": 3,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002071,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 4,
+"k": 3,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.00226,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 4,
+"k": 3,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.001947,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 5,
+"k": 3,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.003978,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 5,
+"k": 3,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002575,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 6,
+"k": 3,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002007,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 6,
+"k": 3,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.001844,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 7,
+"k": 3,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": [
+15
+]
+},
+"text": "{\"unsupported\":[15]}",
+"cost": 0.002436,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 7,
+"k": 3,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002013,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 8,
+"k": 3,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": [
+8
+]
+},
+"text": "{\"unsupported\":[8]}",
+"cost": 0.002387,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 8,
+"k": 3,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002069,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 9,
+"k": 3,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": [
+9
+]
+},
+"text": "{\"unsupported\":[9]}",
+"cost": 0.002262,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 9,
+"k": 3,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002009,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 10,
+"k": 3,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002374,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 10,
+"k": 3,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.001971,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 11,
+"k": 3,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002041,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 11,
+"k": 3,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.001973,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 12,
+"k": 3,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002006,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 12,
+"k": 3,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002528,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 13,
+"k": 3,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 13,
+"k": 3,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002007,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 14,
+"k": 3,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002618,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 14,
+"k": 3,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.00186,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 15,
+"k": 3,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002097,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 15,
+"k": 3,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.001884,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 16,
+"k": 3,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002328,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 16,
+"k": 3,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002095,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 17,
+"k": 3,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002529,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 17,
+"k": 3,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002066,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 18,
+"k": 3,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002118,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 18,
+"k": 3,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.00194,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 19,
+"k": 3,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": [
+9
+]
+},
+"text": "{\"unsupported\":[9]}",
+"cost": 0.002268,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 19,
+"k": 3,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.00197,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 0,
+"k": 4,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": [
+7,
+10,
+15
+]
+},
+"text": "{\"unsupported\":[7,10,15]}",
+"cost": 0.002967,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 0,
+"k": 4,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002026,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 1,
+"k": 4,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": [
+11
+]
+},
+"text": "{\"unsupported\":[11]}",
+"cost": 0.002793,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 1,
+"k": 4,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.001962,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 2,
+"k": 4,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": [
+14
+]
+},
+"text": "{\"unsupported\":[14]}",
+"cost": 0.002054,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 2,
+"k": 4,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.001998,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 3,
+"k": 4,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": [
+9
+]
+},
+"text": "{\"unsupported\":[9]}",
+"cost": 0.002023,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 3,
+"k": 4,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002072,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 4,
+"k": 4,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": [
+13
+]
+},
+"text": "{\"unsupported\":[13]}",
+"cost": 0.002164,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 4,
+"k": 4,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002013,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 5,
+"k": 4,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": [
+10
+]
+},
+"text": "{\"unsupported\":[10]}",
+"cost": 0.002257,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 5,
+"k": 4,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.003046,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 6,
+"k": 4,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": [
+1
+]
+},
+"text": "{\"unsupported\":[1]}",
+"cost": 0.002456,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 6,
+"k": 4,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.00198,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 7,
+"k": 4,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": [
+15
+]
+},
+"text": "{\"unsupported\":[15]}",
+"cost": 0.002115,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 7,
+"k": 4,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002004,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 8,
+"k": 4,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": [
+8
+]
+},
+"text": "{\"unsupported\":[8]}",
+"cost": 0.002101,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 8,
+"k": 4,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.001955,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 9,
+"k": 4,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": [
+9
+]
+},
+"text": "{\"unsupported\":[9]}",
+"cost": 0.002181,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 9,
+"k": 4,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.00187,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 10,
+"k": 4,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": [
+13
+]
+},
+"text": "{\"unsupported\":[13]}",
+"cost": 0.001988,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 10,
+"k": 4,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.001882,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 11,
+"k": 4,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": [
+14
+]
+},
+"text": "{\"unsupported\":[14]}",
+"cost": 0.00212,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 11,
+"k": 4,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.001954,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 12,
+"k": 4,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": [
+15
+]
+},
+"text": "{\"unsupported\":[15]}",
+"cost": 0.00213,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 12,
+"k": 4,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002059,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 13,
+"k": 4,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002209,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 13,
+"k": 4,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.001968,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 14,
+"k": 4,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": [
+2
+]
+},
+"text": "{\"unsupported\":[2]}",
+"cost": 0.001977,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 14,
+"k": 4,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002026,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 15,
+"k": 4,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": [
+18
+]
+},
+"text": "{\"unsupported\":[18]}",
+"cost": 0.001966,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 15,
+"k": 4,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002025,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 16,
+"k": 4,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": [
+13
+]
+},
+"text": "{\"unsupported\":[13]}",
+"cost": 0.002062,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 16,
+"k": 4,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.001901,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 17,
+"k": 4,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": [
+14
+]
+},
+"text": "{\"unsupported\":[14]}",
+"cost": 0.002133,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 17,
+"k": 4,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.001932,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 18,
+"k": 4,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": [
+14
+]
+},
+"text": "{\"unsupported\":[14]}",
+"cost": 0.002047,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 18,
+"k": 4,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.001951,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 19,
+"k": 4,
+"named": 0,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": [
+9
+]
+},
+"text": "{\"unsupported\":[9]}",
+"cost": 0.002227,
+"refusal": false,
+"stop": "completed"
+},
+{
+"i": 19,
+"k": 4,
+"named": 1,
+"model": "gpt-6.1-terra",
+"sample": 7,
+"ans": {
+"unsupported": []
+},
+"text": "{\"unsupported\":[]}",
+"cost": 0.002201,
+"refusal": false,
+"stop": "completed"
+}
+]

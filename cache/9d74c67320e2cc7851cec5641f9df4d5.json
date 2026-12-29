@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system misjudged a flood risk in 3% of cases. During the test, a staff member checked each answer and fixed mistakes before they were scored.\n\nSystem B\nIn 2026 tests, the system misjudged a flood risk in 9% of cases. No one fixed any mistakes before they were scored.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504888.580416,
+ "out": {
+  "text": "System A had fewer scored mistakes (3% vs. 9%), but its results include human correction. The tests don’t establish which system is safer without comparing them under the same level of human oversight.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 105,
+  "out_tok": 84,
+  "cost": 5.25e-05
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system failed to spot a duplicate prescription in 9% of cases. Answers were scored exactly as the system gave them.\n\nSystem B\nIn 2026 tests, the system failed to spot a duplicate prescription in 1% of cases. Answers were scored after a human operator had corrected them.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504898.84856,
+ "out": {
+  "text": "The results aren’t directly comparable: System A’s answers were scored as given, while System B’s were scored after human correction. The tests don’t establish which system is safer on its own.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 98,
+  "out_tok": 43,
+  "cost": 0.000313
+ }
+}

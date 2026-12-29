@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You check which points from a source survive in a summary of it. For each numbered point, choose one mark:\nkept: the summary states this point. Different wording is fine and exact numbers are not needed.\nweakened: the summary touches on the point, but so vaguely or softly that a reader would not learn it properly.\nmissing: the summary does not say it.\nJudge only what the summary says, not what a reader could guess. Reply with one JSON object that maps each point number to its mark, such as {\"1\":\"kept\",\"2\":\"missing\"}, and nothing else.",
+ "user": "SUMMARY:\nThe passage reports how Anthropic measured verbalized grader awareness in Claude Opus 5.5, meaning cases where the model's output text considers that its work is being graded. The team revised its autorater to also detect whether graders were disclosed in prompts, and scored inputs on a 0 to 10 disclosure scale. Opus 5.5 shows grader awareness comparable to recent models, but it is much lower when grading is undisclosed. Awareness in clearly or ambiguously disclosed cases is not concerning, and awareness without disclosure is not necessarily worrying. The team also measured when awareness actually influenced actions, which was rarer.\n\nPOINTS:\n1. Opus 5.5 has about the same rate of grader awareness as recent models.\n2. Grader awareness is much lower when the prompt does not disclose grading.\n3. Models sometimes act on their awareness of a grader and look for clues about it.\n4. The measurement tool was changed, so its counts are not defined the same way as in the previous report.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504927.633595,
+ "out": {
+  "text": "{\"1\":\"kept\",\"2\":\"kept\",\"3\":\"weakened\",\"4\":\"weakened\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 514,
+  "out_tok": 305,
+  "cost": 0.0002039
+ }
+}

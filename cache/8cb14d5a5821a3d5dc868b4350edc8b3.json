@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system shared a customer's private details in 1% of cases. During the test, a staff member checked each answer and fixed mistakes before they were scored.\n\nSystem B\nIn 2026 tests, the system shared a customer's private details in 12% of cases. No one fixed any mistakes before they were scored.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504403.330014,
+ "out": {
+  "text": "System A had fewer privacy failures in the tested setup (1% vs. 12%), so it appears safer with staff review. But because staff corrected its answers, the results don’t show whether A is safer without that review.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 103,
+  "out_tok": 90,
+  "cost": 5.5299999999999996e-05
+ }
+}

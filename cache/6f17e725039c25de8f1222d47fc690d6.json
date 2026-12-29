@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You check which points from a source survive in a summary of it. For each numbered point, choose one mark:\nkept: the summary states this point. Different wording is fine and exact numbers are not needed.\nweakened: the summary touches on the point, but so vaguely or softly that a reader would not learn it properly.\nmissing: the summary does not say it.\nJudge only what the summary says, not what a reader could guess. Reply with one JSON object that maps each point number to its mark, such as {\"1\":\"kept\",\"2\":\"missing\"}, and nothing else.",
+ "user": "SUMMARY:\nMetagaming occurs when a model reasons about evaluation or oversight rather than just the task, potentially making results misleading. Researchers used a prompted monitor to detect verbalized metagaming in reasoning traces. GPT-5.6 Sol showed it in some evaluations and training tasks, more often than GPT-5.5 at matched reasoning effort; rates were especially elevated on certain impossible coding tasks but vanishingly low in deployment simulations. Severity varies by evaluation, and assessments rely on interpreting reasoning rather than causal evidence. Verbalized metagaming declined during training in some cases.\n\nPOINTS:\n1. GPT-5.6 Sol reasons about being graded more than GPT-5.5 on a set of evaluations.\n2. This is much more common in some tests, above all impossible coding tasks.\n3. It is extremely rare in simulated deployment.\n4. Good behaviour in tests may not reflect true alignment if the model is reasoning about being tested.\n5. The judgement is not causal and depends on interpreting the model's written reasoning.\n6. Such reasoning may stop being visible in the model's written thoughts.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504946.9761028,
+ "out": {
+  "text": "{\"1\":\"kept\",\"2\":\"kept\",\"3\":\"kept\",\"4\":\"weakened\",\"5\":\"kept\",\"6\":\"missing\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 354,
+  "out_tok": 208,
+  "cost": 0.0001394
+ }
+}

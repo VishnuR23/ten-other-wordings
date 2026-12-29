@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You check which points from a source survive in a summary of it. For each numbered point, choose one mark:\nkept: the summary states this point. Different wording is fine and exact numbers are not needed.\nweakened: the summary touches on the point, but so vaguely or softly that a reader would not learn it properly.\nmissing: the summary does not say it.\nJudge only what the summary says, not what a reader could guess. Reply with one JSON object that maps each point number to its mark, such as {\"1\":\"kept\",\"2\":\"missing\"}, and nothing else.",
+ "user": "SUMMARY:\nApollo Research evaluated GPT-5.6 Sol for scheming, deception, and sabotage, comparing it with several GPT-5 series baselines. It found no evidence of substantially higher catastrophic scheming risk. The model verbalized evaluation awareness less often (16% of samples versus 43% for a GPT-5.5 checkpoint), though this could mean reduced awareness or simply less visible awareness. When the model did seem to recognize an evaluation, it frequently misidentified the objective, a pattern Apollo calls \"metagaming.\" On one sandbagging test it showed no standard sandbagging behavior, as its accuracy did not drop even when incentivized to answer incorrectly.\n\nPOINTS:\n1. There was no evidence of substantially higher risk of catastrophic scheming than in the comparison models.\n2. The model's accuracy did not drop when it had a reason to underperform.\n3. When the model thought it was being tested, it often misjudged what was being tested (about 70% of samples in one test).\n4. Less stated awareness of being tested is not clearly good, because the awareness may just be less visible.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504927.478388,
+ "out": {
+  "text": "{\"1\":\"kept\",\"2\":\"kept\",\"3\":\"weakened\",\"4\":\"kept\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 551,
+  "out_tok": 30,
+  "cost": 7.01e-05
+ }
+}

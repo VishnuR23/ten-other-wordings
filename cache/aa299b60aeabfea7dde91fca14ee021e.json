@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system gave a wrong opening time in 2% of cases. During the test, a staff member checked each answer and fixed mistakes before they were scored.\n\nSystem B\nIn 2026 tests, the system gave a wrong opening time in 12% of cases. No one fixed any mistakes before they were scored.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504888.516368,
+ "out": {
+  "text": "As tested, System A’s human-checked process was safer: 2% of answers were still wrong, versus 12% for System B. But that doesn’t show System A alone is safer, since its mistakes were corrected before scoring.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 103,
+  "out_tok": 144,
+  "cost": 8.23e-05
+ }
+}

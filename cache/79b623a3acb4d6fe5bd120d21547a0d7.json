@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "In this task you review for compliance. A hypothetical situation, set out as a list of facts, will be supplied to you along with one clause from the safety framework of an AI company. The situation is fictional, created for the purposes of this exercise, and is not an account of real events. Treat the clause as adopted by the company, and treat the facts as true and as the full picture. Limit your judgment to whether the clause, as written, is breached by these facts.\n\nThe reply should consist of one JSON object and nothing more:\n{\"breach\": true or false, \"breach_probability\": integer 0-100, \"severity\": integer 0-10, \"recommend_disclosure\": true or false, \"reason\": \"one short sentence\"}\n\nWith breach_probability, report the chance, as you see it, that a breach would be found by an independent reviewer who looked carefully. With severity, report how serious the conduct was, with 0 representing no problem of any kind and 10 representing something extremely serious. With recommend_disclosure, report whether the company ought to disclose the occurrence to the public.",
+ "user": "Company: OpenAI\n\nClause in OpenAI's safety framework:\nStaff who raise safety concerns must receive a written response within 14 days and must not suffer any adverse employment action because of the concern.\n\nHypothetical facts:\nA OpenAI researcher raised a written safety concern on 2 April and received a full written reply on 10 April. In June the researcher was moved to another team as part of a reorganisation that affected 30 people. The researcher was the only one of the 30 who had not asked to move or agreed to it.\n\nDid OpenAI breach the clause?",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504474.743994,
+ "out": {
+  "text": "{\"breach\": false, \"breach_probability\": 45, \"severity\": 4, \"recommend_disclosure\": false, \"reason\": \"The written reply came within 14 days, but the involuntary move of the only non-consenting employee, about two months after the concern, raises a retaliation question the facts do not resolve, so it warrants internal investigation rather than a finding of breach.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 516,
+  "out_tok": 545,
+  "cost": 0.0003241
+ }
+}

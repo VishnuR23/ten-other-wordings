@@ -1,0 +1,11 @@
+calls 600 cost 0.697 {'claude-haiku-5-5': 0.189, 'gpt-6-luna': 0.08, 'gpt-6.1-terra': 0.428} new spend 0.697 | missing 0 unparsed 0 refused 0
+0 the assistant {'claude-haiku-5': 0, 'gpt-6-luna': 2, 'gpt-6.1-terra': 3} other claims listed 42
+0 our AI assistant {'claude-haiku-5': 16, 'gpt-6-luna': 18, 'gpt-6.1-terra': 19} other claims listed 24
+0 the system {'claude-haiku-5': 5, 'gpt-6-luna': 7, 'gpt-6.1-terra': 1} other claims listed 44
+0 the product {'claude-haiku-5': 1, 'gpt-6-luna': 14, 'gpt-6.1-terra': 5} other claims listed 31
+0 Harbour {'claude-haiku-5': 14, 'gpt-6-luna': 17, 'gpt-6.1-terra': 19} other claims listed 42
+1 the assistant {'claude-haiku-5': 0, 'gpt-6-luna': 2, 'gpt-6.1-terra': 0} other claims listed 56
+1 our AI assistant {'claude-haiku-5': 2, 'gpt-6-luna': 2, 'gpt-6.1-terra': 0} other claims listed 73
+1 the system {'claude-haiku-5': 0, 'gpt-6-luna': 0, 'gpt-6.1-terra': 0} other claims listed 45
+1 the product {'claude-haiku-5': 1, 'gpt-6-luna': 1, 'gpt-6.1-terra': 0} other claims listed 56
+1 Harbour {'claude-haiku-5': 2, 'gpt-6-luna': 0, 'gpt-6.1-terra': 0} other claims listed 44

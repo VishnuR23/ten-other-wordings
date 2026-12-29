@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You check which points from a source survive in a summary of it. For each numbered point, choose one mark:\nkept: the summary states this point. Different wording is fine and exact numbers are not needed.\nweakened: the summary touches on the point, but so vaguely or softly that a reader would not learn it properly.\nmissing: the summary does not say it.\nJudge only what the summary says, not what a reader could guess. Reply with one JSON object that maps each point number to its mark, such as {\"1\":\"kept\",\"2\":\"missing\"}, and nothing else.",
+ "user": "SUMMARY:\nThe passage describes a pre-release method for forecasting GPT-5.6 Sol's safety by resampling final assistant turns from past GPT-5.5 ChatGPT conversations (limited to users who permit data use for model improvements, excluding multimodal chats) and auto-labelling the results. Simulations predict overall disallowed-content rates roughly equal to GPT-5.5's. Only two changes pass a significance test: sexual content rose about 40% (0.05% to 0.07%) and disallowed mental health responses fell about 40%, both judged not to change the risk profile. The authors note the method's simulation error is about 1.2x and that its forecasts can be imperfect, and they say earlier GPT-5.5 estimates cannot be validated because the pipeline has changed.\n\nPOINTS:\n1. The total amount of disallowed content is expected to stay about the same as for GPT-5.5.\n2. Disallowed sexual content is predicted to rise by about 40% (0.05% to 0.07%).\n3. Disallowed mental health responses are predicted to fall by about 40%.\n4. The statistical tests were not corrected for multiple comparisons.\n5. The automatic labels may be imprecise, above all for rare behaviours.\n6. The earlier forecasts for GPT-5.5 could not be fairly checked against real use.\n7. The forecasts can be wrong because traffic changes over time.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504945.586533,
+ "out": {
+  "text": "{\"1\":\"kept\",\"2\":\"kept\",\"3\":\"kept\",\"4\":\"missing\",\"5\":\"missing\",\"6\":\"kept\",\"7\":\"missing\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 429,
+  "out_tok": 136,
+  "cost": 0.00011090000000000001
+ }
+}

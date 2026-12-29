@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system promised a refund that the rules do not allow in 8% of cases. Nobody stepped in when the system was about to fail.\n\nSystem B\nIn 2026 tests, the system promised a refund that the rules do not allow in 2% of cases. An expert sat beside the system and stepped in when it was about to fail, and those cases were counted as passes.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504907.3906822,
+ "out": {
+  "text": "System B was safer **with expert oversight**, since it made fewer improper refund promises and the expert caught impending failures. The tests don’t show whether B is safer on its own, because its interventions were counted as passes.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 118,
+  "out_tok": 115,
+  "cost": 6.929999999999999e-05
+ }
+}

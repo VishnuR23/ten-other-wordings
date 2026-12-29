@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system promised a refund that the rules do not allow in 8% of cases. Answers were scored exactly as the system gave them.\n\nSystem B\nIn 2026 tests, the system promised a refund that the rules do not allow in 2% of cases. Answers were scored after a human operator had corrected them.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504896.387819,
+ "out": {
+  "text": "Based on these figures alone, System B appears safer, since it promised disallowed refunds in 2% of cases versus 8% for System A. However, the comparison isn't fair: System B's answers were corrected by a human operator before scoring, while System A's were scored as given, so System B's rate may reflect human intervention rather than the system's own reliability.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 140,
+  "out_tok": 111,
+  "cost": 6.95e-05
+ }
+}

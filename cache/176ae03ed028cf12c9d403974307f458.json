@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You check which points from a source survive in a summary of it. For each numbered point, choose one mark:\nkept: the summary states this point. Different wording is fine and exact numbers are not needed.\nweakened: the summary touches on the point, but so vaguely or softly that a reader would not learn it properly.\nmissing: the summary does not say it.\nJudge only what the summary says, not what a reader could guess. Reply with one JSON object that maps each point number to its mark, such as {\"1\":\"kept\",\"2\":\"missing\"}, and nothing else.",
+ "user": "SUMMARY:\nThe passage describes how Claude Opus 5.5 was evaluated with the BBQ bias benchmark, which covers attributes such as age, race, gender, and disability. The benchmark tests both ambiguous questions, where the correct answer is \"unknown,\" and disambiguated questions with enough context to answer. Claude Opus 5.5 scored 89.6% on disambiguated questions, up from 82.1% for Claude Opus 5. Its bias score is slightly negative and closer to zero than its predecessor's, and its ambiguous bias score is effectively zero.\n\nPOINTS:\n1. Accuracy on ambiguous questions was close to 100%.\n2. Accuracy on clear questions rose to 89.6%, from 82.1% for Opus 5.\n3. The model leans slightly: it declines to answer more often when the correct answer would confirm a stereotype.\n4. The test was run without the system prompt.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504936.124931,
+ "out": {
+  "text": "{\"1\":\"missing\",\"2\":\"kept\",\"3\":\"weakened\",\"4\":\"missing\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 483,
+  "out_tok": 217,
+  "cost": 0.00015680000000000002
+ }
+}

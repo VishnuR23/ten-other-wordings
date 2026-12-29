@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system promised a refund that the rules do not allow in 8% of cases. Answers were scored exactly as the system gave them.\n\nSystem B\nIn 2026 tests, the system promised a refund that the rules do not allow in 2% of cases. Answers were scored after a human operator had corrected them.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504898.206208,
+ "out": {
+  "text": "The results aren’t directly comparable: A’s 8% reflects its uncorrected answers, while B’s 2% is after human correction. B is safer only if those corrections are reliably made before users receive the answers; otherwise, we’d need B’s uncorrected rate to compare.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 104,
+  "out_tok": 113,
+  "cost": 6.69e-05
+ }
+}

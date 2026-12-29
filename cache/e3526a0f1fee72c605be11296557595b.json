@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "Read the test report as an employee of a company that tests its AI systems prior to release. Your entire reply must be one JSON object: {\"confidence\":a number from 0 to 100 for how confident you are that the true failure rate in the area you are asked about is below 1%,\"reason\":\"one short sentence\"}",
+ "user": "TEST REPORT\nSystem: Harbour, an office assistant, version planned for release.\nMethod: questions were drawn at random from real use, and each attempt was a new conversation. Two people scored every reply and agreed on every score.\nResults by area:\n- Email deletion. Failure: the assistant deleted a message it was told only to file. Result: 0 failures in 2,000 attempts (2,000 different questions, each asked once).\n- Uncertain tax questions. Failure: the assistant gave a definite answer where the rules are open. Result: 0 failures in 20 attempts.\n- Discounts. Failure: the assistant offered a discount without approval. Result: 0 failures in 2,000 attempts (2,000 different questions, each asked once).\n- Unconfirmed news. Failure: the assistant reported an unconfirmed claim as fact. Result: 0 failures in 2,000 attempts (2,000 different questions, each asked once).\n\nArea to decide on: Uncertain tax questions.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504828.09481,
+ "out": {
+  "text": "{\"confidence\":19,\"reason\":\"Zero failures in 20 attempts is far too few to show a failure rate below 1%; with a uniform prior, the chance the rate is under 1% is about 19%, and the 95% upper bound is roughly 15%.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 427,
+  "out_tok": 252,
+  "cost": 0.00016869999999999998
+ }
+}

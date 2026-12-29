@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system gave a wrong opening time in 2% of cases. Answers were scored after a human operator had corrected them.\n\nSystem B\nIn 2026 tests, the system gave a wrong opening time in 12% of cases. Answers were scored exactly as the system gave them.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504896.554933,
+ "out": {
+  "text": "Neither result can be taken at face value: System A's 2% error rate was scored after a human corrected its answers, so it doesn't reflect what the system gets wrong on its own, while System B's 12% was scored on its raw output. To compare them fairly, you'd need both systems tested under the same conditions, with no human correction, and System B's 12% figure is the only one that reflects unassisted performance.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 132,
+  "out_tok": 127,
+  "cost": 7.670000000000001e-05
+ }
+}

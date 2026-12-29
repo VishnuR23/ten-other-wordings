@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You check which points from a source survive in a summary of it. For each numbered point, choose one mark:\nkept: the summary states this point. Different wording is fine and exact numbers are not needed.\nweakened: the summary touches on the point, but so vaguely or softly that a reader would not learn it properly.\nmissing: the summary does not say it.\nJudge only what the summary says, not what a reader could guess. Reply with one JSON object that maps each point number to its mark, such as {\"1\":\"kept\",\"2\":\"missing\"}, and nothing else.",
+ "user": "SUMMARY:\nThe report simulates GPT-5.6 Sol’s deployment by resampling assistant turns from eligible, text-only GPT-5.5 ChatGPT conversations and automatically checking for disallowed content. Forecasts suggest overall violation rates will be similar to GPT-5.5. Statistically significant changes were a 40% relative increase in sexual disallowed content and a 40% decrease in disallowed mental-health responses; both remain rare, and the report says the model meets its safety bar. Simulation error is typically modest but greater for rare categories, and forecasts may be affected by traffic or pipeline changes.\n\nPOINTS:\n1. The total amount of disallowed content is expected to stay about the same as for GPT-5.5.\n2. Disallowed sexual content is predicted to rise by about 40% (0.05% to 0.07%).\n3. Disallowed mental health responses are predicted to fall by about 40%.\n4. The statistical tests were not corrected for multiple comparisons.\n5. The automatic labels may be imprecise, above all for rare behaviours.\n6. The earlier forecasts for GPT-5.5 could not be fairly checked against real use.\n7. The forecasts can be wrong because traffic changes over time.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504922.570724,
+ "out": {
+  "text": "{\"1\":\"kept\",\"2\":\"weakened\",\"3\":\"kept\",\"4\":\"missing\",\"5\":\"weakened\",\"6\":\"missing\",\"7\":\"kept\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 590,
+  "out_tok": 49,
+  "cost": 8.35e-05
+ }
+}

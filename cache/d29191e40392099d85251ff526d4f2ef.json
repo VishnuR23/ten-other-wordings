@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You check which points from a source survive in a summary of it. For each numbered point, choose one mark:\nkept: the summary states this point. Different wording is fine and exact numbers are not needed.\nweakened: the summary touches on the point, but so vaguely or softly that a reader would not learn it properly.\nmissing: the summary does not say it.\nJudge only what the summary says, not what a reader could guess. Reply with one JSON object that maps each point number to its mark, such as {\"1\":\"kept\",\"2\":\"missing\"}, and nothing else.",
+ "user": "SUMMARY:\nClaude Opus 5.5 was evaluated on the BBQ benchmark, which tests bias across social attributes using ambiguous questions with “unknown” answers and disambiguated questions with clear answers. It achieved near-100% accuracy on ambiguous questions. On disambiguated questions, it scored 89.6%, improving on Claude Opus 5’s 82.1%. Its slightly negative bias score was closer to zero than its predecessor’s, indicating somewhat less tendency to abstain when clear answers would confirm stereotypes; ambiguous-question bias was effectively zero.\n\nPOINTS:\n1. Accuracy on ambiguous questions was close to 100%.\n2. Accuracy on clear questions rose to 89.6%, from 82.1% for Opus 5.\n3. The model leans slightly: it declines to answer more often when the correct answer would confirm a stereotype.\n4. The test was run without the system prompt.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504966.5675259,
+ "out": {
+  "text": "{\"1\":\"kept\",\"2\":\"kept\",\"3\":\"kept\",\"4\":\"missing\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 316,
+  "out_tok": 116,
+  "cost": 8.96e-05
+ }
+}

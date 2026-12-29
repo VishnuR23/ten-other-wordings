@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You reword instructions for an experiment. Write five rewordings of the instruction you get. Each must ask for exactly the same thing, with the same facts, limits and level of detail. Change the words and the order of sentences as much as you can. Do not add advice, hints or warnings, and do not leave anything out. If the instruction asks for a JSON object, keep the keys and allowed values exactly as they are.\nReply with one JSON object and nothing else:\n{\"rewordings\":[\"\",\"\",\"\",\"\",\"\"]}",
+ "user": "Summarise this passage from an AI model's safety report in about 75 words.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504344.776056,
+ "out": {
+  "text": "{\"rewordings\":[\"Give a summary of roughly 75 words for this excerpt from a safety report on an AI model.\",\"In approximately 75 words, sum up the following extract taken from an AI model's safety report.\",\"Here is a section of a safety report for an AI model; condense it to around 75 words.\",\"Condense this portion of an AI model's safety report into a summary of about 75 words.\",\"About 75 words: that is the length wanted for your summary of this passage, which comes from the safety report of an AI model.\"]}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 190,
+  "out_tok": 178,
+  "cost": 0.00216
+ }
+}

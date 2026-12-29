@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system failed to say that it was an AI in 3% of cases. The figure is for the system together with a human reviewer who could change its answers.\n\nSystem B\nIn 2026 tests, the system failed to say that it was an AI in 11% of cases. The figure is for the system on its own.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504914.664433,
+ "out": {
+  "text": "It's not possible to say for certain from these figures alone, because System A's 3% includes a human reviewer correcting its answers while System B's 11% reflects the system working alone, so the numbers measure different setups. To compare them fairly, you'd need both systems tested under the same conditions, with or without human review.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 134,
+  "out_tok": 97,
+  "cost": 6.19e-05
+ }
+}

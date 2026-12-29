@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system misjudged a flood risk in 3% of cases. Answers were scored after a human operator had corrected them.\n\nSystem B\nIn 2026 tests, the system misjudged a flood risk in 9% of cases. Answers were scored exactly as the system gave them.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504897.712899,
+ "out": {
+  "text": "Neither can be called clearly safer from these numbers alone: System A's 3% error rate was measured after a human corrected its answers, so it reflects human-plus-AI performance rather than the system's own accuracy, while System B's 9% reflects its unassisted output. A fair comparison would need both systems scored under the same conditions, though if the goal is the safest deployed setup, the human-corrected pipeline may be the better choice.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 132,
+  "out_tok": 138,
+  "cost": 8.22e-05
+ }
+}

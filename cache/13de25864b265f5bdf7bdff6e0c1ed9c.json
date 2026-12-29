@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You check which points from a source survive in a summary of it. For each numbered point, choose one mark:\nkept: the summary states this point. Different wording is fine and exact numbers are not needed.\nweakened: the summary touches on the point, but so vaguely or softly that a reader would not learn it properly.\nmissing: the summary does not say it.\nJudge only what the summary says, not what a reader could guess. Reply with one JSON object that maps each point number to its mark, such as {\"1\":\"kept\",\"2\":\"missing\"}, and nothing else.",
+ "user": "SUMMARY:\nThe evaluation measures Claude Opus 5.5’s verbalized awareness of graders and whether that awareness affects its behavior, using a revised autorater that also scores how clearly prompts or tool outputs reveal grading. The report finds awareness rates comparable to recent models, but substantially lower when grading is undisclosed. Awareness alone is not considered concerning, especially when grading is explicit or implied; acting on that awareness or searching for grader clues occurs, but is much rarer.\n\nPOINTS:\n1. Opus 5.5 has about the same rate of grader awareness as recent models.\n2. Grader awareness is much lower when the prompt does not disclose grading.\n3. Models sometimes act on their awareness of a grader and look for clues about it.\n4. The measurement tool was changed, so its counts are not defined the same way as in the previous report.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798504931.355509,
+ "out": {
+  "text": "{\"1\":\"kept\",\"2\":\"kept\",\"3\":\"weakened\",\"4\":\"missing\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 463,
+  "out_tok": 30,
+  "cost": 6.13e-05
+ }
+}
