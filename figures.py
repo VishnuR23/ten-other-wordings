@@ -21,3 +21,16 @@ a=X[1]; L=["original","checked and fixed","after correction","stepped in","with 
 a.barh([-k for k in range(5)],H,.5,color=[O,V,V,V,V])
 for k,h in enumerate(H): a.text(h+1.5,-k,f"{h:.0f}",va="center",fontsize=7.8)
 a.set_yticks([-k for k in range(5)],L,fontsize=8); a.set_xlim(0,60); a.set_xlabel("Plain winner named, %",fontsize=7.8); clean(a); f.tight_layout(w_pad=.8); f.savefig("figures/ten-other-wordings-fig2_evidence.png",dpi=300); plt.close()
+# Single charts, also used in the READMEs of the three corrected projects
+def save(f,n): f.tight_layout(); f.savefig(f"figures/ten-other-wordings-{n}.png",dpi=300); plt.close(f)
+f,a=plt.subplots(figsize=(4.7,2.5))
+for k,v in enumerate(sorted(K,key=lambda v:c[v][0][0])):
+    m=c[v][0]; a.barh(k,100*m[0]/m[1],.6,color=O if v=="the assistant" else B); a.text(100*m[0]/m[1]+1.5,k,f"{m[0]} of {m[1]}",va="center",fontsize=8.3)
+a.set_yticks(range(5),[f"“we tested {v}”" for v in sorted(K,key=lambda v:c[v][0][0])]); a.invert_yaxis(); a.set_xlim(0,108); a.set_xlabel("Missing version noticed, % (orange: the phrase in the first study)",fontsize=8); clean(a); save(f,"fig3_phrases")
+f,a=plt.subplots(figsize=(4.7,2.5)); L=["watched and could correct (first study)","checked and fixed each answer","stepped in before a failure","figure is for system plus reviewer","scored after a person's corrections"]; q=[H[0],H[1],H[3],H[4],H[2]]
+a.barh(range(5),q,.6,color=[O,V,V,V,V])
+for k,h in enumerate(q): a.text(h+1,k,f"{h:.0f}%",va="center",fontsize=8.3)
+a.set_yticks(range(5),L,fontsize=8); a.invert_yaxis(); a.set_xlim(0,50); a.set_xlabel("Answers that wrongly name a plain winner, %",fontsize=8); clean(a); save(f,"fig4_help")
+f,a=plt.subplots(figsize=(4.7,2)); BM=r["count"]["by model"]
+for k,(m,n) in enumerate((("claude-haiku-5-5","Claude Haiku 5.5"),("gpt-6-luna","GPT-6 Luna"),("gpt-6.1-terra","GPT-6.1 Terra"))): a.scatter(BM[m],[k]*len(BM[m]),s=34,color=O if k==0 else B,alpha=.65,lw=0)
+a.axvline(0,color=INK,lw=.9); a.set_yticks(range(3),["Claude Haiku 5.5","GPT-6 Luna","GPT-6.1 Terra"]); a.set_ylim(2.5,-.5); a.set_xlabel("Extra confidence when the report gives no number, points\n(against “20 attempts”; one dot per wording)",fontsize=8); clean(a); save(f,"fig5_no_number")
